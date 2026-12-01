@@ -1,0 +1,19 @@
+import type { MetadataRoute } from "next";
+import { pageContent } from "@/config/seo";
+import { site } from "@/config/site";
+import { routes } from "@/constants";
+import { industries } from "@/data/industries";
+import { services } from "@/data/services";
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const { url } = site;
+  if (!url) return [];
+
+  const paths = [
+    ...Object.values(routes).filter((path) => pageContent[path].published),
+    ...services.map(({ slug }) => `${routes.services}/${slug}`),
+    ...industries.map(({ slug }) => `${routes.industries}/${slug}`),
+  ];
+
+  return paths.map((path) => ({ url: new URL(path, url).href }));
+}

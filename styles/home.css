@@ -1,0 +1,56 @@
+@layer components {
+  .home-section {
+    padding-block: clamp(3.75rem, 7vw, 7rem);
+  }
+
+  .home-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 750;
+    letter-spacing: 0.15em;
+    line-height: 1.5;
+    text-transform: uppercase;
+  }
+
+  .home-hero {
+    background:
+      radial-gradient(ellipse at 88% 14%, color-mix(in srgb, var(--brand-orange) 8%, transparent), transparent 47%),
+      var(--card);
+  }
+
+  .home-visual-grid {
+    background-image:
+      linear-gradient(to right, rgb(255 255 255 / 0.065) 1px, transparent 1px),
+      linear-gradient(to bottom, rgb(255 255 255 / 0.065) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .home-healthcare {
+    background:
+      radial-gradient(ellipse at 80% 28%, color-mix(in srgb, var(--brand-orange) 11%, transparent), transparent 45%),
+      var(--brand-navy);
+  }
+
+  .home-hero-enter {
+    animation: home-arrive 500ms ease-out both;
+  }
+
+  @supports (animation-timeline: view()) {
+    .home-heading-reveal {
+      animation: home-arrive linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 24%;
+    }
+  }
+}
+
+@keyframes home-arrive {
+  from { opacity: 0.72; transform: translateY(0.65rem); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-hero-enter,
+  .home-heading-reveal {
+    animation: none;
+  }
+}

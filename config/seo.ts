@@ -1,0 +1,74 @@
+import type { Metadata } from "next";
+import { site } from "@/config/site";
+import { routes, type WebsiteRoute } from "@/constants";
+
+export const pageContent: Record<
+  WebsiteRoute,
+  { title: string; description: string; published?: true }
+> = {
+  [routes.home]: {
+    title: `${site.name} | Healthcare Technology & Software Development Company`,
+    description: "Discounts Pvt. Ltd. provides healthcare technology, telemedicine platform development, web development, mobile applications, e-commerce and custom enterprise software solutions.",
+    published: true,
+  },
+  [routes.about]: { title: "About", description: site.description, published: true },
+  [routes.services]: {
+    title: "Services",
+    description: "Explore software development, design, infrastructure, and consulting services.",
+    published: true,
+  },
+  [routes.industries]: {
+    title: "Industries",
+    description: "Explore industry-specific technology solutions, starting with healthcare.",
+    published: true,
+  },
+  [routes.healthcare]: {
+    title: "Healthcare",
+    description: "Explore telemedicine, medical software, hospital management, and online pharmacy development.",
+    published: true,
+  },
+  [routes.products]: { title: "Products", description: "Product listings are pending." },
+  [routes.portfolio]: { title: "Portfolio", description: "Published case studies are pending." },
+  [routes.technologies]: { title: "Technologies", description: "Technology profiles are pending." },
+  [routes.careers]: { title: "Careers", description: "There are no published job listings." },
+  [routes.blog]: { title: "Blog", description: "There are no published articles." },
+  [routes.contact]: { title: "Contact", description: "Verified contact details are pending." },
+  [routes.quote]: { title: "Get a Quote", description: "Online quote requests will be available in a future phase." },
+  [routes.privacy]: { title: "Privacy Policy", description: "The privacy policy is pending publication." },
+  [routes.terms]: { title: "Terms and Conditions", description: "The terms and conditions are pending publication." },
+};
+
+export const defaultMetadata: Metadata = {
+  metadataBase: site.url,
+  icons: { icon: { url: site.brand.faviconPath, type: "image/png" } },
+  title: { default: site.name, template: `%s | ${site.name}` },
+  description: site.description,
+  robots: { index: Boolean(site.url), follow: true },
+  openGraph: {
+    type: "website",
+    siteName: site.name,
+    title: site.name,
+    description: site.description,
+    url: site.url,
+  },
+  twitter: { card: "summary", title: site.name, description: site.description },
+};
+
+export function contentMetadata(title: string, description: string, path: string): Metadata {
+  const url = site.url ? new URL(path, site.url) : undefined;
+  return {
+    title,
+    description,
+    alternates: url ? { canonical: url } : undefined,
+    openGraph: { type: "website", siteName: site.name, title, description, url },
+    twitter: { card: "summary", title, description },
+  };
+}
+
+export function pageMetadata(path: WebsiteRoute): Metadata {
+  const { title, description, published } = pageContent[path];
+  return {
+    ...contentMetadata(title, description, path),
+    robots: { index: Boolean(published && site.url), follow: true },
+  };
+}

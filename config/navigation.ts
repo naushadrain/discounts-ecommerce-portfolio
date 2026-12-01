@@ -1,0 +1,67 @@
+import { routes } from "@/constants";
+import { business, healthcare, industries, infrastructure, innovation, software, type Destination } from "@/data/navigation-destinations";
+import type { NavigationGroup, NavigationItem, NavigationLink } from "@/types/navigation";
+
+function destinationLinks(base: string, items: readonly Destination[]): NavigationLink[] {
+  return items.map(([slug, label, description, icon]) => ({
+    href: `${base}/${slug}`, label, description, icon,
+  }));
+}
+
+export const startProject = { label: "Start a Project", href: routes.quote };
+export const contactLink = { label: "Contact Us", href: routes.contact };
+export const legalLinks = [
+  { label: "Privacy Policy", href: routes.privacy },
+  { label: "Terms & Conditions", href: routes.terms },
+];
+export const companyLinks = {
+  about: { label: "About Us", href: routes.about, description: "Get to know Discounts Pvt. Ltd." },
+  mission: { label: "Mission, Vision & Values", href: routes.about, fallback: true },
+  team: { label: "Leadership & Team", href: routes.about, fallback: true },
+  whyUs: { label: "Why Choose Us", href: routes.about, fallback: true },
+  process: { label: "Our Development Process", href: routes.about, fallback: true },
+  careers: { label: "Careers", href: routes.careers, description: "Explore career opportunities." },
+  partners: { label: "Partners & Clients", href: routes.about, fallback: true },
+} satisfies Record<string, NavigationLink>;
+export const insightLinks = {
+  blog: { label: "Blog & Articles", href: routes.blog },
+  caseStudies: { label: "Case Studies", href: routes.portfolio },
+  technologies: { label: "Technologies", href: routes.technologies },
+  faq: { label: "FAQs", href: `${routes.home}#faq` },
+} satisfies Record<string, NavigationLink>;
+export const serviceGroups: readonly NavigationGroup[] = [
+  { title: "Software Development", links: destinationLinks(routes.services, software) },
+  { title: "Design & Innovation", links: destinationLinks(routes.services, innovation) },
+  { title: "Infrastructure & Support", links: destinationLinks(routes.services, infrastructure) },
+];
+export const healthcareLinks = destinationLinks(routes.products, healthcare);
+const industryLinks = destinationLinks(routes.industries, industries);
+
+export const primaryNavigation: readonly NavigationItem[] = [
+  { label: "Home", href: routes.home },
+  { id: "company", label: "Company", groups: [{ links: Object.values(companyLinks) }] },
+  {
+    id: "services", label: "Services", groups: serviceGroups,
+    overview: { label: "View All Services", href: routes.services },
+  },
+  {
+    id: "solutions", label: "Solutions",
+    groups: [
+      { title: "Healthcare Technology", links: [{ label: "Healthcare Overview", href: routes.healthcare }, ...healthcareLinks] },
+      { title: "Business Technology", links: destinationLinks(routes.products, business) },
+    ],
+    featured: {
+      label: "Explore Healthcare Solutions", href: routes.healthcare,
+      description: "Explore technology for virtual care, hospitals, pharmacies, and clinical workflows.",
+    },
+    overview: { label: "View All Solutions", href: routes.products },
+  },
+  {
+    id: "industries", label: "Industries",
+    groups: [{ links: industryLinks.slice(0, 5) }, { links: industryLinks.slice(5) }],
+    overview: { label: "View All Industries", href: routes.industries },
+  },
+  { label: "Portfolio", href: routes.portfolio },
+  { id: "insights", label: "Insights", groups: [{ links: Object.values(insightLinks) }] },
+  { label: "Contact", href: routes.contact },
+];

@@ -1,0 +1,1327 @@
+# ROLE
+
+Act as a senior Next.js frontend architect, award-quality corporate website UI/UX designer, creative developer and enterprise software engineer.
+
+# PROJECT INFORMATION
+
+Company Name: Discounts Pvt. Ltd.
+
+Company Tagline: Your Vision. Our Technology.
+
+Project Name: Discounts Corporate Website
+
+Business Type: IT Services, Healthcare Technology, Software Development and Digital Transformation Company.
+
+The company specializes in:
+
+- Telemedicine platform development
+- Healthcare and medical software
+- Hospital management systems
+- Electronic medical records
+- Online pharmacy solutions
+- Laboratory management systems
+- Web development
+- Mobile application development
+- E-commerce development
+- Enterprise software
+- ERP and CRM systems
+- Inventory management
+- Cloud computing and DevOps
+- Artificial intelligence and automation
+- UI/UX design
+- IT consulting and technical support
+
+# CURRENT PROJECT STATUS
+
+The Next.js project is already installed and running successfully.
+
+The project uses the root-level app/ directory with Next.js App Router.
+
+The project foundation, folder structure, global design system, header, desktop mega menus, mobile navigation and footer have already been implemented.
+
+The existing header and footer design has been approved.
+
+The existing UI includes:
+
+- White professional navigation header
+- Company logo with orange-red branding
+- Orange active navigation states
+- Icon-based mega menus
+- Premium deep navy footer
+- Dark gradient footer CTA
+- Consistent corporate typography
+- Light and dark theme support
+
+# CRITICAL INSTRUCTIONS
+
+- Preserve the existing approved header and footer.
+- Do not redesign or replace the existing navigation.
+- Do not modify existing mega menu behavior unnecessarily.
+- Do not redesign the company logo.
+- Do not create a src/ directory.
+- Do not recreate the Next.js project.
+- Do not unnecessarily reinstall dependencies.
+- Do not break existing routes or functionality.
+- Follow the existing AGENTS.md instructions.
+- Inspect existing components before creating new components.
+- Work directly inside the existing project workspace.
+
+# PHASE OBJECTIVE
+
+Design and implement a complete, premium, modern, responsive and production-quality homepage for Discounts Pvt. Ltd.
+
+The homepage must communicate that the company is a complete technology solutions provider with strong specialization in healthcare and telemedicine.
+
+The homepage should look like a professionally designed international enterprise technology website, not a generic AI-generated landing page.
+
+# TASK 01 — INSPECT THE EXISTING PROJECT
+
+Before implementation, inspect:
+
+- AGENTS.md
+- package.json
+- app/layout.tsx
+- app/(website)/layout.tsx
+- app/(website)/page.tsx
+- Existing global CSS
+- Existing design tokens
+- Existing Tailwind CSS configuration
+- Existing shadcn/ui components
+- Existing shared components
+- Existing header and footer
+- Existing theme provider
+- Existing company configuration
+- Existing navigation configuration
+- Existing data modules
+- Existing TypeScript interfaces
+- Existing public assets
+
+Reuse existing architecture, components and design tokens wherever possible.
+
+# TASK 02 — BRAND DESIGN SYSTEM
+
+Follow the existing brand identity.
+
+Brand colors:
+
+- Primary Orange: #FF6500
+- Primary Dark Orange: #C63D00
+- Secondary Red: #E60000
+- Deep Navy: #0F172A
+- Slate Navy: #1E293B
+- Body Text: #334155
+- Muted Text: #64748B
+- Light Background: #F8FAFC
+- White: #FFFFFF
+- Border: #E2E8F0
+
+Brand gradient:
+
+linear-gradient(135deg, #FF6500 0%, #E60000 100%)
+
+Use existing semantic design tokens rather than repeatedly hardcoding colors.
+
+Typography:
+
+- Headings: Plus Jakarta Sans
+- Body: Inter
+- Nepali content: Noto Sans Devanagari
+
+Preserve existing font configuration where appropriate.
+
+Design principles:
+
+- Premium corporate appearance
+- Clean visual hierarchy
+- Generous whitespace
+- Strong typography
+- Balanced section spacing
+- Subtle orange accents
+- Professional dark navy sections
+- Consistent border radius
+- Meaningful visual content
+- Accessible color contrast
+- Fully responsive layouts
+- Light and dark theme compatibility
+
+Avoid excessive gradients, unnecessary glassmorphism, repetitive cards and distracting animations.
+
+# TASK 03 — HERO SECTION
+
+Create a premium split-layout hero section.
+
+Desktop layout:
+
+- Left side: marketing content and CTA buttons.
+- Right side: meaningful technology illustration or software product visual.
+
+Mobile layout:
+
+- Content first.
+- Visual content below.
+- Responsive typography and buttons.
+
+Eyebrow text:
+
+YOUR DIGITAL TRANSFORMATION PARTNER
+
+Main heading:
+
+Engineering Technology.
+Transforming Healthcare.
+Empowering Businesses.
+
+Highlight selected words using the existing orange brand color or accessible brand gradient.
+
+Description:
+
+We build innovative digital solutions, from telemedicine and healthcare platforms to enterprise software, mobile applications and e-commerce ecosystems. Our technology expertise helps businesses simplify operations, improve experiences and achieve sustainable digital growth.
+
+Primary CTA:
+
+Start Your Project
+
+Destination: /get-a-quote
+
+Secondary CTA:
+
+Explore Our Solutions
+
+Destination: /products
+
+Add three compact capability indicators:
+
+- Secure by Design
+- Scalable Solutions
+- Healthcare Focused
+
+Use relevant Lucide icons.
+
+Hero visual concept:
+
+- Healthcare dashboard
+- Telemedicine mobile application
+- Software development interface
+- Cloud infrastructure
+- Connected digital technology elements
+
+Inspect available project assets first.
+
+If no suitable illustration exists, create a tasteful original SVG or CSS-based technology illustration using the company brand colors.
+
+Do not download random copyrighted images.
+
+Do not reference missing image files.
+
+Do not present illustrative dashboards as actual completed company projects.
+
+Use subtle entrance animations and decorative background elements.
+
+Avoid large animations that negatively affect page performance.
+
+The hero must look visually impressive immediately after the website loads.
+
+# TASK 04 — CORE EXPERTISE STRIP
+
+Create a compact horizontal expertise strip below the hero.
+
+Include:
+
+- Healthcare Technology
+- Web Development
+- Mobile Applications
+- Enterprise Software
+- E-commerce Solutions
+- Cloud & AI
+
+Use clean icons and short labels.
+
+The layout should adapt to mobile screens.
+
+Do not display fake client logos or unverified partnerships.
+
+# TASK 05 — ABOUT COMPANY SECTION
+
+Section label:
+
+ABOUT DISCOUNTS PVT. LTD.
+
+Heading:
+
+Your Trusted Partner in Digital Transformation
+
+Description:
+
+Discounts Pvt. Ltd. is a technology solutions company focused on developing innovative software, healthcare platforms and digital business solutions. We combine technology, design and business understanding to create secure, scalable and user-friendly digital products.
+
+Additional content:
+
+From healthcare organizations and growing startups to established enterprises, our goal is to help businesses turn complex challenges into practical technology solutions.
+
+Create a two-column layout.
+
+Include a meaningful technology or team-related visual.
+
+Highlight four capabilities:
+
+- Business-focused technology solutions
+- Healthcare and medical software expertise
+- End-to-end product development
+- Long-term technical support
+
+CTA:
+
+Discover Our Company
+
+Destination: /about
+
+Do not invent company history, establishment dates, employee numbers or office locations.
+
+# TASK 06 — IT SERVICES SECTION
+
+Section label:
+
+OUR SERVICES
+
+Heading:
+
+Complete Technology Solutions for Modern Businesses
+
+Description:
+
+From initial concept to deployment and ongoing support, we provide comprehensive technology services designed around your business requirements.
+
+Create a premium responsive service grid.
+
+Include the following services:
+
+## Web Development
+
+Modern corporate websites, web applications, portals and scalable digital platforms.
+
+Icon: Monitor or Code2
+
+Route: /services/web-development
+
+## Mobile App Development
+
+Android, iOS and cross-platform mobile applications.
+
+Icon: Smartphone
+
+Route: /services/mobile-app-development
+
+## Custom Software Development
+
+Tailored enterprise software, business applications, ERP and CRM solutions.
+
+Icon: Layers
+
+Route: /services/custom-software-development
+
+## E-commerce Development
+
+Online stores, multi-vendor marketplaces, payment systems and digital commerce platforms.
+
+Icon: ShoppingCart
+
+Route: /services/ecommerce-development
+
+## UI/UX Design
+
+User-centered interfaces, design systems, prototypes and digital experiences.
+
+Icon: Palette
+
+Route: /services/ui-ux-design
+
+## Cloud & DevOps
+
+Cloud infrastructure, deployment automation, containerization and CI/CD.
+
+Icon: Cloud
+
+Route: /services/cloud-devops
+
+## AI & Automation
+
+Intelligent applications, AI integrations and business process automation.
+
+Icon: BrainCircuit
+
+Route: /services/ai-automation
+
+## API Development & Integration
+
+Secure REST APIs, third-party integrations and connected software ecosystems.
+
+Icon: Workflow
+
+Route: /services/api-development
+
+## Software Testing & QA
+
+Functional testing, performance testing and software quality assurance.
+
+Icon: ClipboardCheck
+
+Route: /services/software-testing
+
+## Cybersecurity
+
+Secure application architecture, vulnerability assessment and data protection.
+
+Icon: ShieldCheck
+
+Route: /services/cybersecurity
+
+## IT Consulting
+
+Technology strategy, architecture planning and digital transformation consulting.
+
+Icon: Lightbulb
+
+Route: /services/it-consulting
+
+## Maintenance & Support
+
+Ongoing technical support, monitoring and software improvements.
+
+Icon: Headset
+
+Route: /services/maintenance-support
+
+Reuse existing service data if available.
+
+Each card should contain:
+
+- Relevant icon
+- Service title
+- Short description
+- Learn More link
+- Subtle hover interaction
+
+Use a featured service layout or visually balanced grid instead of making every card unnecessarily identical.
+
+Include a View All Services CTA linking to /services.
+
+# TASK 07 — HEALTHCARE TECHNOLOGY SPECIALIZATION
+
+This must be one of the most visually important homepage sections.
+
+Use a premium deep navy background or another visually distinct layout that matches the existing brand.
+
+Section label:
+
+HEALTHCARE TECHNOLOGY
+
+Heading:
+
+Building the Future of Digital Healthcare
+
+Description:
+
+We design and develop connected healthcare solutions that help medical organizations improve patient experiences, simplify clinical workflows and deliver more accessible healthcare services.
+
+Showcase:
+
+## Telemedicine Platforms
+
+- Online doctor consultations
+- Video consultation
+- Appointment booking
+- Digital prescriptions
+- Patient and doctor applications
+
+Route: /products/telemedicine
+
+## Hospital Management Systems
+
+- Patient registration
+- OPD and IPD workflows
+- Billing and administration
+- Hospital reporting
+
+Route: /products/hospital-management
+
+## Electronic Medical Records
+
+- Digital patient records
+- Clinical documentation
+- Medical history
+- Controlled record access
+
+Route: /products/electronic-medical-records
+
+## Online Pharmacy Solutions
+
+- Medicine catalog
+- Prescription workflows
+- Order management
+- Inventory and delivery integration
+
+Route: /products/online-pharmacy
+
+## Laboratory Management Systems
+
+- Laboratory test booking
+- Sample tracking
+- Digital reports
+- Diagnostic workflows
+
+Route: /products/laboratory-management
+
+## Healthcare Mobile Applications
+
+- Patient applications
+- Doctor applications
+- Health monitoring
+- Appointment management
+
+Route: /products/healthcare-applications
+
+Create a visually distinctive healthcare showcase using meaningful illustrations, interface mockups or an interactive solution selector.
+
+Ensure the section remains accessible and responsive.
+
+Include a primary CTA:
+
+Explore Healthcare Solutions
+
+Destination: /healthcare
+
+Do not claim HIPAA compliance, medical certifications or regulatory approvals unless verified.
+
+Do not make unsupported medical effectiveness claims.
+
+# TASK 08 — DIGITAL PRODUCTS AND BUSINESS SOLUTIONS
+
+Section label:
+
+OUR SOLUTIONS
+
+Heading:
+
+Powerful Software for Real Business Challenges
+
+Showcase:
+
+- ERP & CRM Solutions
+- Inventory & Billing Systems
+- Multi-Vendor Marketplaces
+- Fleet & Rider Management
+- SaaS Solutions
+- Business Process Automation
+
+Use relevant icons, product illustrations or clearly labeled conceptual software mockups.
+
+Each solution should contain:
+
+- Solution name
+- Short description
+- Key capabilities
+- Explore Solution link
+
+Use the existing product data and route configuration.
+
+Include a View All Solutions CTA linking to /products.
+
+Distinguish between available commercial products, custom development capabilities and proposed solutions.
+
+Do not claim that an unfinished or conceptual product is already launched.
+
+# TASK 09 — INDUSTRIES WE SERVE
+
+Section label:
+
+INDUSTRIES WE SERVE
+
+Heading:
+
+Technology Solutions Across Industries
+
+Include:
+
+- Healthcare & Medical
+- E-commerce & Retail
+- Education
+- Banking & Finance
+- Transportation & Logistics
+- Travel & Hospitality
+- Real Estate
+- Manufacturing
+- Startups & Enterprises
+- NGO & Government
+
+Use a visually attractive responsive industry layout.
+
+Each industry should include:
+
+- Industry icon
+- Industry name
+- Short description
+- Relevant detail-page link
+
+Avoid generic repetitive card layouts.
+
+Include a View All Industries CTA.
+
+Destination: /industries
+
+# TASK 10 — FEATURED PROJECTS AND PORTFOLIO
+
+Section label:
+
+OUR WORK
+
+Heading:
+
+Turning Ideas into Digital Experiences
+
+Description:
+
+Explore how technology, design and thoughtful development come together to solve real business challenges.
+
+Create a premium portfolio showcase.
+
+Support project categories:
+
+- All Projects
+- Healthcare
+- Web Applications
+- Mobile Applications
+- E-commerce
+- Enterprise Software
+
+Each project card should support:
+
+- Project image
+- Project name
+- Industry
+- Project category
+- Short overview
+- Technology stack
+- Case study link
+
+Use only verified projects from existing project data.
+
+Do not invent client names, completed projects, revenue results or performance statistics.
+
+If no real project data exists, either:
+
+- Display clearly labeled solution concepts; or
+- Hide the completed-project showcase until real data is provided.
+
+Do not display an empty or broken portfolio section.
+
+CTA:
+
+Explore Our Portfolio
+
+Destination: /portfolio
+
+# TASK 11 — WHY CHOOSE US
+
+Section label:
+
+WHY DISCOUNTS PVT. LTD.
+
+Heading:
+
+More Than Development. A Technology Partnership.
+
+Showcase six core principles:
+
+1. Business-Focused Approach
+
+Technology solutions designed around practical business requirements.
+
+2. Healthcare Technology Expertise
+
+Specialized development capabilities for healthcare and medical workflows.
+
+3. Modern Technology Stack
+
+Maintainable software using suitable modern technologies.
+
+4. Security & Quality
+
+Security-conscious development and systematic quality assurance.
+
+5. Transparent Collaboration
+
+Clear communication and structured project development.
+
+6. Long-Term Support
+
+Technical support and continuous software improvements.
+
+Use a visually balanced layout with meaningful icons.
+
+Avoid unsupported claims such as being the number one IT company or guaranteeing 100% security.
+
+# TASK 12 — TECHNOLOGY STACK
+
+Section label:
+
+OUR TECHNOLOGY STACK
+
+Heading:
+
+Built with Modern and Reliable Technologies
+
+Organize technologies into categories.
+
+Frontend:
+
+- React
+- Next.js
+- TypeScript
+- Tailwind CSS
+- Vue.js
+- Angular
+
+Backend:
+
+- Node.js
+- Express.js
+- Laravel
+- PHP
+- Python
+- .NET
+
+Mobile:
+
+- Flutter
+- React Native
+- Kotlin
+- Swift
+
+Database:
+
+- MySQL
+- PostgreSQL
+- MongoDB
+- Redis
+
+Cloud & DevOps:
+
+- AWS
+- Azure
+- Google Cloud
+- Docker
+- Kubernetes
+- GitHub Actions
+- Nginx
+
+Healthcare:
+
+- HL7
+- FHIR
+- DICOM
+- WebRTC
+
+Design:
+
+- Figma
+
+Use existing verified technology data where available.
+
+Do not imply company expertise in technologies that have not been confirmed.
+
+Support a category-based technology display.
+
+Use recognizable technology logos where available through approved local assets.
+
+If official logos are unavailable, use accessible text-based technology badges.
+
+Do not install a large icon package solely for this section.
+
+CTA:
+
+Explore Our Technologies
+
+Destination: /technologies
+
+# TASK 13 — DEVELOPMENT PROCESS
+
+Section label:
+
+HOW WE WORK
+
+Heading:
+
+From Your Vision to a Complete Digital Product
+
+Create a professional development process timeline.
+
+Step 01: Discovery & Consultation
+
+Understand the business, requirements and project goals.
+
+Step 02: Planning & Strategy
+
+Define the scope, technical architecture and delivery plan.
+
+Step 03: UI/UX Design
+
+Create wireframes, prototypes and user-centered interfaces.
+
+Step 04: Development
+
+Build scalable frontend, backend and mobile applications.
+
+Step 05: Testing & Quality Assurance
+
+Validate functionality, security, usability and performance.
+
+Step 06: Deployment & Launch
+
+Configure production environments and release the product.
+
+Step 07: Maintenance & Support
+
+Monitor, maintain and improve the application.
+
+Use a horizontal or multi-row timeline on desktop and vertical timeline on mobile.
+
+Use subtle scroll animations if supported by existing dependencies.
+
+# TASK 14 — ENGAGEMENT MODELS
+
+Section label:
+
+WORK WITH US
+
+Heading:
+
+Flexible Collaboration for Your Business
+
+Create three engagement model cards.
+
+## Fixed Price Project
+
+Suitable for projects with clearly defined requirements and scope.
+
+## Dedicated Development Team
+
+Suitable for businesses requiring ongoing development collaboration.
+
+## Time & Material
+
+Suitable for evolving projects requiring flexible development arrangements.
+
+Include appropriate CTA links to /get-a-quote.
+
+Do not invent pricing, hourly rates or contractual commitments.
+
+# TASK 15 — COMPANY ACHIEVEMENTS
+
+Prepare a reusable company statistics section.
+
+Support configurable metrics:
+
+- Completed Projects
+- Happy Clients
+- Years of Experience
+- Technology Professionals
+- Industries Served
+
+Only render verified company statistics.
+
+Do not generate fake numbers.
+
+If verified metrics are unavailable, hide the statistics section and report the missing information.
+
+# TASK 16 — CLIENTS AND PARTNERS
+
+Section label:
+
+CLIENTS & PARTNERS
+
+Heading:
+
+Building Meaningful Technology Partnerships
+
+Prepare a responsive client and partner logo showcase.
+
+Use only verified company relationships and actual provided logos.
+
+Do not use recognizable company logos to imply nonexistent partnerships.
+
+Hide the section when no verified client or partner data exists.
+
+# TASK 17 — CLIENT TESTIMONIALS
+
+Section label:
+
+CLIENT EXPERIENCES
+
+Heading:
+
+What Our Clients Say
+
+Create a reusable testimonial section supporting:
+
+- Client name
+- Designation
+- Company name
+- Client photograph
+- Testimonial
+- Optional verified rating
+
+Use accessible carousel controls if multiple testimonials exist.
+
+Avoid autoplay unless it can be paused.
+
+Do not invent testimonials or ratings.
+
+Hide the section if verified testimonial data is unavailable.
+
+# TASK 18 — LEADERSHIP AND TEAM
+
+Section label:
+
+OUR PEOPLE
+
+Heading:
+
+The People Behind the Technology
+
+Prepare a professional team showcase.
+
+Each team card should support:
+
+- Actual photograph
+- Name
+- Designation
+- Short professional introduction
+- LinkedIn profile
+
+Use verified team information only.
+
+Do not generate fictional employees or leadership profiles.
+
+Hide the section if actual team information is unavailable.
+
+CTA:
+
+Meet Our Team
+
+Destination: /about#team
+
+Verify the anchor exists before linking.
+
+# TASK 19 — BLOG AND INSIGHTS
+
+Section label:
+
+LATEST INSIGHTS
+
+Heading:
+
+Ideas, Technology and Digital Innovation
+
+Create a featured article grid supporting:
+
+- Featured image
+- Article category
+- Article title
+- Short excerpt
+- Publication date
+- Reading time
+- Read Article link
+
+Use existing published blog data.
+
+Suggested future article topics:
+
+- The Future of Telemedicine in Nepal
+- How Healthcare Software Improves Clinical Workflows
+- Choosing the Right Technology Stack for Your Business
+- Benefits of Custom Software Development
+- Building Secure and Scalable E-commerce Platforms
+
+Do not display suggested articles as already published unless actual article pages exist.
+
+Hide the section or provide a valid link to the blog page when no articles are published.
+
+CTA:
+
+View All Insights
+
+Destination: /blog
+
+# TASK 20 — FREQUENTLY ASKED QUESTIONS
+
+Section ID:
+
+faq
+
+Section label:
+
+FREQUENTLY ASKED QUESTIONS
+
+Heading:
+
+Everything You Need to Know
+
+Create an accessible FAQ accordion using the existing UI component library.
+
+Include the following questions and answers.
+
+Q: What services does Discounts Pvt. Ltd. provide?
+
+A: We provide website development, mobile application development, healthcare software, telemedicine solutions, e-commerce development, custom software, cloud services and IT consulting.
+
+Q: Do you develop custom healthcare and telemedicine applications?
+
+A: Yes. Our healthcare development capabilities include telemedicine platforms, appointment systems, hospital management workflows, electronic medical records and healthcare mobile applications.
+
+Q: Can you develop both Android and iOS applications?
+
+A: Mobile application solutions can be developed for Android, iOS and cross-platform requirements based on the project scope.
+
+Q: How much does a software development project cost?
+
+A: Project costs depend on the requirements, complexity, technology, integrations and delivery timeline. Contact our team for a customized quotation.
+
+Q: How long does software development take?
+
+A: Development timelines depend on the project scope, complexity and required features. A project plan is prepared after understanding the requirements.
+
+Q: Do you provide maintenance and technical support?
+
+A: Maintenance and technical support can be included based on the agreed project requirements and support arrangement.
+
+Q: Can you integrate existing software and third-party APIs?
+
+A: Yes. Integration requirements can be evaluated to connect existing systems, payment gateways, external APIs and business platforms.
+
+Q: Can you work with international clients?
+
+A: Contact our team to discuss remote collaboration, project requirements and suitable engagement arrangements.
+
+Q: How do I start a project?
+
+A: Submit your requirements through the Start a Project page or contact our team to discuss your business objectives.
+
+Use the existing FAQ data module where appropriate.
+
+Include a Contact Us link below the FAQ section.
+
+# TASK 21 — HOMEPAGE FINAL CTA
+
+The existing footer already contains a premium "Have a Project in Mind?" CTA.
+
+Reuse that existing CTA.
+
+Do not create another identical CTA immediately above the footer.
+
+Ensure the transition between the homepage FAQ section and existing footer CTA looks natural.
+
+# TASK 22 — HOMEPAGE COMPONENT ARCHITECTURE
+
+Follow the existing root-level project structure.
+
+Create or update components under:
+
+components/sections/home/
+
+Suggested files:
+
+- hero-section.tsx
+- expertise-strip.tsx
+- about-section.tsx
+- services-section.tsx
+- healthcare-section.tsx
+- solutions-section.tsx
+- industries-section.tsx
+- portfolio-section.tsx
+- why-choose-us-section.tsx
+- technologies-section.tsx
+- process-section.tsx
+- engagement-section.tsx
+- achievements-section.tsx
+- partners-section.tsx
+- testimonials-section.tsx
+- team-section.tsx
+- insights-section.tsx
+- faq-section.tsx
+
+Create or reuse shared components under:
+
+components/shared/
+
+Create or reuse card components under:
+
+components/cards/
+
+Keep homepage content centralized in existing data modules or a typed homepage data configuration.
+
+Use existing data files where available:
+
+- data/services.ts
+- data/industries.ts
+- data/products.ts
+- data/projects.ts
+- data/technologies.ts
+- data/testimonials.ts
+- data/team.ts
+- data/faqs.ts
+
+Update the existing homepage:
+
+app/(website)/page.tsx
+
+If the existing homepage is in app/page.tsx, follow the actual project architecture.
+
+Do not introduce duplicate homepage routes.
+
+The homepage file should primarily compose reusable section components.
+
+Do not place the entire homepage implementation into one enormous page.tsx file.
+
+# TASK 23 — VISUAL DESIGN AND SECTION COMPOSITION
+
+Create a varied and professionally designed page.
+
+Recommended composition:
+
+- Hero: soft white background with technology illustration.
+- Expertise strip: compact clean horizontal layout.
+- About: spacious white split layout.
+- Services: soft gray background with premium service cards.
+- Healthcare: distinctive deep navy showcase.
+- Solutions: clean white product-focused layout.
+- Industries: compact visual industry grid.
+- Portfolio: large project visuals.
+- Why Choose Us: balanced content and icon layout.
+- Technologies: categorized logo or text grid.
+- Development Process: timeline.
+- Engagement Models: three professional cards.
+- FAQ: clean and spacious accordion layout.
+- Footer: preserve existing approved design.
+
+Alternate backgrounds thoughtfully.
+
+Use visual hierarchy rather than placing every section inside identical bordered cards.
+
+Maintain a consistent content container.
+
+Use responsive spacing and typography.
+
+Do not make the page unnecessarily long by adding filler content.
+
+Hide sections without verified data.
+
+# TASK 24 — ANIMATIONS AND INTERACTIONS
+
+Use Framer Motion or existing animation utilities only if already available.
+
+Implement:
+
+- Subtle hero entrance animation
+- Gentle section reveal
+- Service card hover states
+- Button hover transitions
+- Technology category switching
+- Portfolio category filtering
+- Accessible FAQ expansion
+
+Avoid:
+
+- Excessive parallax
+- Heavy background videos
+- Continuous distracting animation
+- Scroll hijacking
+- Large JavaScript animation bundles
+- Animations that hide important content when JavaScript fails
+
+Respect prefers-reduced-motion.
+
+Keep Server Components as the default.
+
+Use Client Components only for interactive features.
+
+# TASK 25 — RESPONSIVE DESIGN
+
+Verify the homepage at:
+
+- 320px
+- 375px
+- 425px
+- 768px
+- 1024px
+- 1280px
+- 1440px
+- 1920px
+
+Ensure:
+
+- No horizontal overflow
+- No clipped content
+- No overlapping elements
+- Readable headings
+- Responsive hero visual
+- Proper button wrapping
+- Responsive card layouts
+- Accessible touch targets
+- Consistent section spacing
+- Correct light and dark theme rendering
+
+The mobile homepage must feel intentionally designed, not simply a compressed desktop layout.
+
+# TASK 26 — SEO OPTIMIZATION
+
+Configure homepage metadata using existing SEO architecture.
+
+Suggested title:
+
+Discounts Pvt. Ltd. | Healthcare Technology & Software Development Company
+
+Suggested description:
+
+Discounts Pvt. Ltd. provides healthcare technology, telemedicine platform development, web development, mobile applications, e-commerce and custom enterprise software solutions.
+
+Include:
+
+- Appropriate canonical URL
+- Open Graph metadata
+- Twitter card metadata
+- Descriptive image alternative text
+- Semantic HTML
+- One primary H1 heading
+- Logical H2 and H3 hierarchy
+- Relevant internal links
+
+Use Organization and WebSite structured data where appropriate.
+
+Include only verified company information.
+
+Do not invent organization addresses, ratings or social profile URLs.
+
+Ensure existing favicon and logo configuration remain intact.
+
+# TASK 27 — PERFORMANCE OPTIMIZATION
+
+Use Next.js Image for suitable image assets.
+
+Optimize:
+
+- Image dimensions
+- Responsive image sizes
+- Above-the-fold loading
+- Below-the-fold lazy loading
+- JavaScript bundle size
+- Font loading
+- Layout stability
+- Core Web Vitals
+
+Prioritize the main hero image appropriately.
+
+Avoid unnecessarily marking every image as high priority.
+
+Do not add large external dependencies without a clear requirement.
+
+Avoid unnecessary API calls.
+
+The homepage must continue to work without a Laravel backend.
+
+# TASK 28 — ACCESSIBILITY
+
+Implement:
+
+- Semantic section landmarks
+- Accessible button labels
+- Keyboard navigation
+- Visible focus states
+- Accessible accordion behavior
+- Meaningful alternative text
+- Sufficient text contrast
+- Reduced-motion support
+- Accessible interactive controls
+
+Do not use decorative icons as the only way to communicate important information.
+
+Do not create nonfunctional links or buttons.
+
+# TASK 29 — VALIDATION AND TESTING
+
+After implementation, run:
+
+npx eslint .
+
+npx tsc --noEmit
+
+npm run build
+
+Resolve all errors introduced by this implementation.
+
+Verify:
+
+- Homepage renders successfully
+- Existing header remains unchanged
+- Existing mega menus remain functional
+- Existing mobile navigation remains functional
+- Existing footer remains unchanged
+- Light mode works
+- Dark mode works
+- All homepage CTA links work
+- All service links resolve
+- All solution links resolve
+- Industry links resolve
+- Portfolio filtering works when applicable
+- FAQ accordion works
+- Images load correctly
+- No hydration errors
+- No browser console errors
+- No horizontal overflow
+
+If browser testing is available, inspect actual rendered screenshots at desktop, tablet and mobile sizes.
+
+Do not claim visual verification or browser testing unless actually performed.
+
+Do not disable ESLint or TypeScript checks to make the build pass.
+
+# EXPECTED FINAL RESPONSE
+
+After implementation, provide:
+
+1. Implementation summary.
+2. Completed homepage sections.
+3. Created files.
+4. Modified files.
+5. Reused components.
+6. Design and animation decisions.
+7. Responsive testing results.
+8. Accessibility improvements.
+9. SEO improvements.
+10. ESLint results.
+11. TypeScript validation results.
+12. Production build results.
+13. Missing company assets or information.
+14. Sections hidden because verified data is unavailable.
+15. Remaining recommendations.
+
+# FINAL IMPORTANT INSTRUCTIONS
+
+Actually implement the complete homepage inside the existing workspace.
+
+Do not simply provide sample code or design recommendations.
+
+Preserve the existing approved header, mega menus and footer.
+
+Create a visually impressive homepage that follows the existing brand identity.
+
+Do not invent company achievements, client names, completed projects, employee profiles or testimonials.
+
+Do not create broken links or nonfunctional buttons.
+
+Do not create unrelated internal pages except minimal route fixes necessary for valid navigation.
+
+Focus on premium visual quality, maintainability, accessibility, responsiveness and performance.
+
+Complete only the homepage development phase.
+
+Stop after implementing and validating the homepage.
