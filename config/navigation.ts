@@ -1,4 +1,6 @@
 import { routes } from "@/constants";
+import { team } from "@/data/team";
+import { partners } from "@/data/home-publication";
 import { business, healthcare, industries, infrastructure, innovation, software, type Destination } from "@/data/navigation-destinations";
 import type { NavigationGroup, NavigationItem, NavigationLink } from "@/types/navigation";
 
@@ -16,12 +18,12 @@ export const legalLinks = [
 ];
 export const companyLinks = {
   about: { label: "About Us", href: routes.about, description: "Get to know Discounts Pvt. Ltd." },
-  mission: { label: "Mission, Vision & Values", href: routes.about, fallback: true },
-  team: { label: "Leadership & Team", href: routes.about, fallback: true },
-  whyUs: { label: "Why Choose Us", href: routes.about, fallback: true },
-  process: { label: "Our Development Process", href: routes.about, fallback: true },
+  mission: { label: "Mission, Vision & Values", href: `${routes.about}#mission-vision` },
+  team: { label: team.length ? "Leadership & Team" : "Company Culture", href: `${routes.about}#${team.length ? "team" : "culture"}` },
+  whyUs: { label: "Why Choose Us", href: `${routes.about}#why-choose-us` },
+  process: { label: "Our Development Process", href: `${routes.about}#development-process` },
   careers: { label: "Careers", href: routes.careers, description: "Explore career opportunities." },
-  partners: { label: "Partners & Clients", href: routes.about, fallback: true },
+  partners: { label: partners.length ? "Partners & Clients" : "Collaborate With Us", href: `${routes.about}#${partners.length ? "partners" : "global-reach"}` },
 } satisfies Record<string, NavigationLink>;
 export const insightLinks = {
   blog: { label: "Blog & Articles", href: routes.blog },

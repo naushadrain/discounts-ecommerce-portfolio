@@ -11,7 +11,11 @@ export const pageContent: Record<
     description: "Discounts Pvt. Ltd. provides healthcare technology, telemedicine platform development, web development, mobile applications, e-commerce and custom enterprise software solutions.",
     published: true,
   },
-  [routes.about]: { title: "About", description: site.description, published: true },
+  [routes.about]: {
+    title: "About Us",
+    description: `Meet ${site.name} and explore our approach to healthcare technology, telemedicine, e-commerce and enterprise software development.`,
+    published: true,
+  },
   [routes.services]: {
     title: "Services",
     description: "Explore software development, design, infrastructure, and consulting services.",

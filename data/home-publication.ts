@@ -6,11 +6,14 @@ export const projectCategories = [
 
 export type ProjectCategory = (typeof projectCategories)[number];
 
-type MetricLabel = "Completed Projects" | "Happy Clients" | "Years of Experience" | "Technology Professionals" | "Industries Served";
+type MetricLabel = "Completed Projects" | "Happy Clients" | "Clients Served" | "Years of Experience" | "Technology Professionals" | "Industries Served" | "Countries Served";
 
 interface Partner {
   name: string;
   logo: PublicationImage;
+  website?: string;
+  category?: "Client" | "Partner";
+  displayOrder?: number;
 }
 
 interface Insight {

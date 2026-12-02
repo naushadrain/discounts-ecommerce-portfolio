@@ -55,6 +55,9 @@ export interface TeamMember {
   bio: string;
   photo?: PublicationImage;
   linkedIn?: string;
+  department?: "Executive Leadership" | "Management" | "Software Engineering" | "UI/UX Design" | "Mobile Development" | "Quality Assurance" | "DevOps and Infrastructure" | "Business Development";
+  socialLinks?: readonly { label: string; href: string }[];
+  displayOrder?: number;
 }
 
 export interface Faq {
