@@ -54,13 +54,16 @@ export const primaryNavigation: readonly NavigationItem[] = [
     id: "solutions", label: "Solutions",
     groups: [
       { title: "Healthcare Technology", links: [{ label: "Healthcare Overview", href: routes.healthcare }, ...healthcareLinks] },
-      { title: "Business Technology", links: destinationLinks(routes.products, business) },
+      { title: "Business Technology", links: [
+        ...destinationLinks(routes.products, business),
+        { label: "School Management", href: routes.products + "/school-management", icon: "school" },
+      ] },
     ],
     featured: {
       label: "Explore Healthcare Solutions", href: routes.healthcare,
       description: "Explore technology for virtual care, hospitals, pharmacies, and clinical workflows.",
     },
-    overview: { label: "View All Solutions", href: routes.products },
+    overview: { label: "View All Products & Solutions", href: routes.products },
   },
   {
     id: "industries", label: "Industries",

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="302" viewBox="0 0 520 302">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#CBD5E1" stroke-width=".8"/></pattern></defs>
+<rect width="520" height="302" fill="#E8EDF3"/><rect width="520" height="302" fill="url(#grid)"/>
+<rect x="21" y="24" width="478" height="249" rx="10" fill="white" stroke="#CFD8E1"/>
+<rect x="21" y="24" width="478" height="42" rx="9" fill="#142139" stroke="#142139"/>
+<rect x="21" y="50" width="478" height="16" rx="0" fill="#142139" stroke="#142139"/>
+<path d="M39 51v-7m7 7V38m7 13V34" fill="none" stroke="#FFAA7A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="68" y="52" fill="#F8FAFC" font-size="16" font-family="system-ui,sans-serif" font-weight="600">Care coordination</text>
+<text x="46" y="98" fill="#AC3500" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Encounter handoffs</text>
+<rect x="39" y="111" width="443" height="29" rx="6" fill="white" stroke="none"/>
+<text x="51" y="130" fill="#142139" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Referral desk</text>
+<text x="315" y="130" fill="#475569" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Received</text>
+<path d="M462 125h7" fill="none" stroke="#AC3500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="39" y="145" width="443" height="29" rx="6" fill="#F1F5F9" stroke="none"/>
+<text x="51" y="164" fill="#142139" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Care team</text>
+<text x="315" y="164" fill="#475569" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Assigned</text>
+<path d="M462 159h7" fill="none" stroke="#AC3500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="39" y="179" width="443" height="29" rx="6" fill="white" stroke="none"/>
+<text x="51" y="198" fill="#142139" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Diagnostic order</text>
+<text x="315" y="198" fill="#475569" font-size="12" font-family="system-ui,sans-serif" font-weight="600">With laboratory</text>
+<path d="M462 193h7" fill="none" stroke="#AC3500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="39" y="213" width="443" height="29" rx="6" fill="#F1F5F9" stroke="none"/>
+<text x="51" y="232" fill="#142139" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Report access</text>
+<text x="315" y="232" fill="#475569" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Authorized</text>
+<path d="M462 227h7" fill="none" stroke="#AC3500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

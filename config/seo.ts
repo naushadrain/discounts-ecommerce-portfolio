@@ -22,8 +22,8 @@ export const pageContent: Record<
     published: true,
   },
   [routes.industries]: {
-    title: "Industries",
-    description: "Explore industry-specific technology solutions, starting with healthcare.",
+    title: "Industry-Specific Software Solutions",
+    description: "Explore software workflows for ten industries, from healthcare and education to manufacturing, retail, hospitality and logistics.",
     published: true,
   },
   [routes.healthcare]: {
@@ -31,7 +31,11 @@ export const pageContent: Record<
     description: `Explore healthcare software development, telemedicine platforms, hospital management systems, electronic medical records, online pharmacy solutions and healthcare mobile applications from ${site.name}`,
     published: true,
   },
-  [routes.products]: { title: "Products", description: "Explore proposed healthcare software solutions and their development scope." },
+  [routes.products]: {
+    title: "Enterprise Software Products & Digital Solutions",
+    description: "Browse healthcare and business software concepts by workflow, including enterprise ERP, school administration, fleet operations, CRM and multi-tenant SaaS.",
+    published: true,
+  },
   [routes.portfolio]: { title: "Portfolio", description: "Published case studies are pending." },
   [routes.technologies]: { title: "Technologies", description: "Technology profiles are pending." },
   [routes.careers]: { title: "Careers", description: "There are no published job listings." },

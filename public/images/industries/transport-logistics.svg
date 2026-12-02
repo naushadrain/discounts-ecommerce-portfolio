@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="302" viewBox="0 0 520 302">
+<defs><pattern id="grid" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 16V0h16" fill="none" stroke="#CBD5E1" stroke-width=".8"/></pattern></defs>
+<rect width="520" height="302" fill="#E8EDF3"/><rect width="520" height="302" fill="url(#grid)"/>
+<rect x="21" y="24" width="478" height="249" rx="10" fill="white" stroke="#CFD8E1"/>
+<rect x="21" y="24" width="478" height="42" rx="9" fill="#142139" stroke="#142139"/>
+<rect x="21" y="50" width="478" height="16" rx="0" fill="#142139" stroke="#142139"/>
+<path d="M39 51v-7m7 7V38m7 13V34" fill="none" stroke="#FFAA7A" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="68" y="52" fill="#F8FAFC" font-size="16" font-family="system-ui,sans-serif" font-weight="600">Transport coordination</text>
+<rect x="39" y="85" width="265" height="167" rx="6" fill="#F1F5F9" stroke="#CFD8E1"/>
+<path d="M45 123l244 15m-236 70 227-27M118 90l25 152m95-151-32 151" fill="none" stroke="#CFD8E1" stroke-width="7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M63 197l57-46 62 19 59-57 39 6" fill="none" stroke="#AC3500" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="60" y="194" width="6" height="6" rx="3" fill="#142139" stroke="#142139"/>
+<rect x="117" y="148" width="6" height="6" rx="3" fill="#142139" stroke="#142139"/>
+<rect x="179" y="167" width="6" height="6" rx="3" fill="#142139" stroke="#142139"/>
+<rect x="238" y="110" width="6" height="6" rx="3" fill="#142139" stroke="#142139"/>
+<rect x="277" y="116" width="6" height="6" rx="3" fill="#142139" stroke="#142139"/>
+<rect x="315" y="95" width="155" height="44" rx="6" fill="white" stroke="#CFD8E1"/>
+<text x="324" y="113" fill="#142139" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Pickup</text>
+<text x="324" y="129" fill="#475569" font-size="10" font-family="system-ui,sans-serif" font-weight="600">Assigned</text>
+<rect x="315" y="152" width="155" height="44" rx="6" fill="white" stroke="#CFD8E1"/>
+<text x="324" y="170" fill="#142139" font-size="12" font-family="system-ui,sans-serif" font-weight="600">Delivery attempt</text>
+<text x="324" y="186" fill="#475569" font-size="10" font-family="system-ui,sans-serif" font-weight="600">Proof pending</text>
+<text x="322" y="238" fill="#475569" font-size="11" font-family="system-ui,sans-serif" font-weight="600">Illustrative route</text>
+</svg>

@@ -1,0 +1,49 @@
+.enterprise-page .service-heading { max-width: 52rem; }
+.enterprise-card { display:flex; flex-direction:column; height:100%; min-width:0; border:1px solid var(--border); border-radius:1rem; overflow:hidden; background:var(--card); }
+.enterprise-card > img { display:block; width:100%; height:auto; }
+.enterprise-card-body { display:flex; flex-direction:column; align-items:flex-start; flex:1; padding:clamp(1.2rem,2.5vw,1.8rem); }
+.enterprise-card-body > p { margin-top:.6rem; color:var(--muted-foreground); }
+.enterprise-card small { display:block; margin:.85rem 0; font-size:.85rem; color:var(--muted-foreground); }
+.enterprise-link { margin-top:auto; display:inline-flex; gap:.4rem; align-items:center; min-height:44px; font-weight:650; color:var(--accent-foreground); }
+.enterprise-link svg { flex:none; }
+.enterprise-link:hover,.enterprise-card h3 a:hover { text-decoration:underline; }
+.enterprise-card:hover,.enterprise-card:focus-within { border-color:var(--primary); }
+.enterprise-points { margin:.9rem 0; padding-left:1.15rem; list-style:disc; line-height:1.7; }
+.enterprise-points li::marker { color:var(--primary); }
+.featured-enterprise,.industry-showcase { display:grid; gap:1.25rem; }
+.catalog-search { display:grid; max-width:40rem; gap:.4rem; margin-bottom:1.1rem; }
+.catalog-search label,.enterprise-spec dt { font-weight:700; }
+.catalog-search input { min-height:48px; width:100%; padding:.65rem 1rem; background:var(--card); border:1px solid var(--input); border-radius:.6rem; }
+.catalog-count { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-top:.75rem; }
+.catalog-count button { min-height:44px; text-decoration:underline; color:var(--accent-foreground); cursor:pointer; }
+.catalog-count button:disabled { color:var(--muted-foreground); cursor:default; text-decoration:none; }
+.module-selector { display:flex; gap:.5rem; flex-wrap:wrap; }
+.module-selector button { min-height:44px; border:1px solid var(--input); border-radius:.5rem; padding:.6rem 1rem; color:var(--foreground); background:var(--card); cursor:pointer; }
+.module-selector button[data-active] { background:var(--brand-navy); color:var(--brand-on-dark); border-bottom:3px solid var(--brand-orange); }
+.module-panel:not([hidden]):not([inert]) { display:grid; gap:1.5rem; align-items:start; margin-top:1.5rem; }
+.module-panel[inert] { display:none; }
+.module-panel .service-lead { margin-top:.5rem; }
+.module-preview { border:1px solid var(--border); border-radius:.8rem; overflow:hidden; min-width:0; background:var(--card); }
+.module-preview figcaption { display:flex; flex-wrap:wrap; justify-content:space-between; gap:.4rem; padding:1rem; background:var(--brand-navy); color:var(--brand-on-dark); }
+.module-preview figcaption span { color:var(--brand-on-dark-muted); font-size:.85rem; }
+.module-preview table { width:100%; border-collapse:collapse; text-align:left; }
+.module-preview th,.module-preview td { padding:.7rem .8rem; border-bottom:1px solid var(--border); font-size:.93rem; }
+.module-preview thead { background:var(--muted); }
+.enterprise-spec { display:grid; gap:1.2rem; margin-top:1.25rem; }
+.enterprise-spec > div { padding-top:1rem; border-top:1px solid rgb(255 255 255 / .3); }
+.enterprise-spec dd { margin-top:.4rem; color:var(--brand-on-dark-muted); }
+.enterprise-relations { margin:2rem 0 1rem; }
+@media(min-width:40rem) {
+  .featured-enterprise,.industry-showcase,.enterprise-spec { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .module-panel:not([hidden]):not([inert]) { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .industry-featured { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; align-items:center; border-top:3px solid var(--primary); }
+}
+@media(min-width:62rem) {
+  .industry-showcase { grid-template-columns:repeat(3,minmax(0,1fr)); }
+  .featured-enterprise .enterprise-card:nth-child(3n+1) { grid-column:1/-1; display:grid; grid-template-columns:1fr 1fr; align-items:center; }
+}
+@media(prefers-reduced-motion:no-preference) {
+  .enterprise-card { transition:transform .18s,border-color .18s; }
+  .enterprise-card:hover { transform:translateY(-2px); }
+  .module-panel:not([inert]) > figure { animation:service-enter .25s ease-out; }
+}
