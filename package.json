@@ -5,8 +5,9 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "start": "serve out -l 3000 --no-clipboard",
+    "lint": "eslint",
+    "postbuild": "node scripts/normalize-export.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.9.0",
@@ -35,6 +36,7 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
+    "serve": "^14.2.8",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   }

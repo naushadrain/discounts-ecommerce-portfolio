@@ -8,8 +8,10 @@ app/
     page.tsx, layout.tsx
     about/, contact/, get-a-quote/, healthcare/, technologies/
     privacy-policy/, terms-and-conditions/
-    blog/, careers/, industries/, portfolio/, products/, services/
+    industries/, products/, services/
       page.tsx and [slug]/page.tsx in each
+    blog/, careers/, portfolio/
+      [[...slug]]/page.tsx for the index and published detail entries
   layout.tsx, globals.css, loading.tsx, error.tsx, not-found.tsx
   robots.ts, sitemap.ts
 components/

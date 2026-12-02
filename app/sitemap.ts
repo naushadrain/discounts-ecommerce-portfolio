@@ -5,6 +5,8 @@ import { routes } from "@/constants";
 import { industries } from "@/data/industries";
 import { services } from "@/data/services";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const { url } = site;
   if (!url) return [];
@@ -15,5 +17,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...industries.map(({ slug }) => `${routes.industries}/${slug}`),
   ];
 
-  return paths.map((path) => ({ url: new URL(path, url).href }));
+  return paths.map((path) => ({ url: new URL(path.endsWith("/") ? path : `${path}/`, url).href }));
 }

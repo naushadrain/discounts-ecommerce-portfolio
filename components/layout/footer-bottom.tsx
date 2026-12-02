@@ -1,13 +1,9 @@
 import Link from "next/link";
-import { cacheLife } from "next/cache";
 import { legalLinks } from "@/config/navigation";
 import { site } from "@/config/site";
 import { Container } from "@/components/shared/container";
 
-export async function FooterBottom() {
-  "use cache";
-  cacheLife("hours");
-
+export function FooterBottom() {
   return (
     <div className="border-t border-white/12 bg-(--brand-navy-deep) py-4 text-sm text-(--brand-on-dark-muted)">
       <Container wide>

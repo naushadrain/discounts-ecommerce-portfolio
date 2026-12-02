@@ -55,7 +55,7 @@ export const defaultMetadata: Metadata = {
 };
 
 export function contentMetadata(title: string, description: string, path: string): Metadata {
-  const url = site.url ? new URL(path, site.url) : undefined;
+  const url = site.url ? new URL(path.endsWith("/") ? path : `${path}/`, site.url) : undefined;
   return {
     title,
     description,

@@ -27,3 +27,8 @@ interface Insight {
 export const metrics: readonly { label: MetricLabel; value: string }[] = [];
 export const partners: readonly Partner[] = [];
 export const insights: readonly Insight[] = [];
+
+export const articles = insights.flatMap(({ href, title, excerpt }) => {
+  const slug = /^\/blog\/([^/?#]+)\/?$/.exec(href)?.[1];
+  return slug ? [{ id: slug, slug, title, description: excerpt }] : [];
+});

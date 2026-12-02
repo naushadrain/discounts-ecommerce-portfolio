@@ -15,7 +15,7 @@ function matches(pathname: string, href: string) {
 }
 
 export function DesktopNavigation() {
-  const pathname = usePathname();
+  const pathname = usePathname().replace(/\/$/, "") || "/";
   return <NavigationItems key={pathname} pathname={pathname} />;
 }
 

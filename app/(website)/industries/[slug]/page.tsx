@@ -5,6 +5,8 @@ import { routes } from "@/constants";
 import { industries } from "@/data/industries";
 import { findDestination, industries as industryDestinations } from "@/data/navigation-destinations";
 
+export const dynamicParams = false;
+
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {

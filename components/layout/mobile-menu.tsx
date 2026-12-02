@@ -9,7 +9,7 @@ import { primaryNavigation, startProject } from "@/config/navigation";
 import type { NavigationLink } from "@/types/navigation";
 
 export function MobileMenu({ children }: { children: ReactNode }) {
-  const pathname = usePathname();
+  const pathname = usePathname().replace(/\/$/, "") || "/";
   return <MobileDrawer key={pathname} pathname={pathname}>{children}</MobileDrawer>;
 }
 

@@ -5,6 +5,8 @@ import { routes } from "@/constants";
 import { services } from "@/data/services";
 import { findDestination, serviceDestinations, getServiceSourceSlug } from "@/data/navigation-destinations";
 
+export const dynamicParams = false;
+
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
