@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+  <defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0v18" fill="none" stroke="#CBD5E1" stroke-opacity=".09"/></pattern></defs>
+  <rect width="520" height="306" fill="#0F172A"/>
+  <rect width="520" height="306" fill="url(#grid)"/>
+  <rect x="45" y="45" width="430" height="225" rx="9" fill="#142139" stroke="#40526a"/>
+  <circle cx="60" cy="61" r="3" fill="#FFAA7A"/>
+  <circle cx="71" cy="61" r="3" fill="#CBD5E1"/>
+  <circle cx="82" cy="61" r="3" fill="#CBD5E1"/>
+  <path d="M45 75h430" fill="none" stroke="#40526a" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="105" fill="#F8FAFC" font-size="15" font-family="system-ui,sans-serif" font-weight="600">Website workspace</text>
+  <rect x="65" y="122" width="77" height="129" rx="4" fill="#263952" stroke="none"/>
+  <path d="M78 142h45" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 163h45" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 184h45" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M78 205h45" fill="none" stroke="#CBD5E1" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="157" y="122" width="289" height="67" rx="5" fill="#263952" stroke="#52647a"/>
+  <path d="M169 175l63.58 -12 16 4 18 -15 72.25 -4" fill="none" stroke="#FFAA7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="157" y="201" width="137" height="51" rx="9" fill="#142139" stroke="#40526a"/>
+  <rect x="305" y="201" width="141" height="51" rx="9" fill="#142139" stroke="#40526a"/>
+  <text x="169" y="231" fill="#CBD5E1" font-size="13" font-family="system-ui,sans-serif" font-weight="600">Content</text>
+  <text x="319" y="231" fill="#CBD5E1" font-size="13" font-family="system-ui,sans-serif" font-weight="600">Enquiries</text>
+</svg>

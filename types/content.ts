@@ -35,6 +35,7 @@ export interface Project extends ContentEntry {
 
 export interface Technology extends ContentEntry {
   category: string;
+  logo?: PublicationImage;
 }
 
 export interface Testimonial {

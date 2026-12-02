@@ -1,42 +1,37 @@
 import { notFound } from "next/navigation";
+import { ServiceDetail } from "@/components/sections/services/service-detail";
 import { DetailPage } from "@/components/shared/detail-page";
 import { contentMetadata } from "@/config/seo";
 import { routes } from "@/constants";
-import { services } from "@/data/services";
-import { findDestination, serviceDestinations, getServiceSourceSlug } from "@/data/navigation-destinations";
+import { findService, legacyServices, serviceAliases, services } from "@/data/services";
+import "@/styles/services.css";
 
 export const dynamicParams = false;
-
 type Props = { params: Promise<{ slug: string }> };
 
 export function generateStaticParams() {
-  const slugs = new Set([...services.map(({ slug }) => slug), ...serviceDestinations.map(([slug]) => slug)]);
-  return Array.from(slugs, (slug) => ({ slug }));
-}
-
-async function getPage(params: Props["params"]) {
-  const { slug } = await params;
-  const published = services.find((item) => item.slug === getServiceSourceSlug(slug));
-  if (published) return { entry: published, pending: false };
-
-  const planned = findDestination(serviceDestinations, slug);
-  if (!planned) notFound();
-
-  return {
-    entry: { ...planned, description: `${planned.description} Details are pending publication.` },
-    pending: true,
-  };
+  const activeAliases = Array.from(serviceAliases.keys()).filter(slug => findService(slug));
+  return [...services.map(s => s.slug), ...legacyServices.map(s => s.slug), ...activeAliases].map(slug => ({ slug }));
 }
 
 export async function generateMetadata({ params }: Props) {
-  const { entry, pending } = await getPage(params);
-  return {
-    ...contentMetadata(entry.title, entry.description, `${routes.services}/${entry.slug}`),
-    ...(pending ? { robots: { index: false, follow: true } } : {}),
+  const { slug } = await params;
+  const service = findService(slug);
+  if (service) return {
+    ...contentMetadata(service.seoTitle, service.seoDescription, routes.services + "/" + service.slug),
+    keywords: [...service.seoKeywords],
+    ...(service.slug !== slug && { robots: { index: false, follow: true } }),
   };
+  const legacy = legacyServices.find(s => s.slug === slug);
+  if (!legacy) notFound();
+  return contentMetadata(legacy.title, legacy.description, routes.services + "/" + slug);
 }
 
 export default async function Detail({ params }: Props) {
-  const { entry } = await getPage(params);
-  return <DetailPage entry={entry} parent={routes.services} />;
+  const { slug } = await params;
+  const service = findService(slug);
+  if (service) return <ServiceDetail service={service}/>;
+  const legacy = legacyServices.find(s => s.slug === slug);
+  if (!legacy) notFound();
+  return <DetailPage entry={legacy} parent={routes.services}/>;
 }

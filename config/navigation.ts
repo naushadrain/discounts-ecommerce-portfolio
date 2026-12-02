@@ -1,11 +1,12 @@
 import { routes } from "@/constants";
 import { team } from "@/data/team";
 import { partners } from "@/data/home-publication";
-import { business, healthcare, industries, infrastructure, innovation, software, type Destination } from "@/data/navigation-destinations";
+import { business, healthcare, industries, infrastructure, innovation, isServiceActive, software, type Destination } from "@/data/navigation-destinations";
 import type { NavigationGroup, NavigationItem, NavigationLink } from "@/types/navigation";
 
 function destinationLinks(base: string, items: readonly Destination[]): NavigationLink[] {
-  return items.map(([slug, label, description, icon]) => ({
+  const published = base === routes.services ? items.filter(([slug]) => isServiceActive(slug)) : items;
+  return published.map(([slug, label, description, icon]) => ({
     href: `${base}/${slug}`, label, description, icon,
   }));
 }

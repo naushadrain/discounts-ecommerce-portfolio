@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+  <defs><pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0v18" fill="none" stroke="#CBD5E1" stroke-opacity=".09"/></pattern></defs>
+  <rect width="520" height="306" fill="#0F172A"/>
+  <rect width="520" height="306" fill="url(#grid)"/>
+  <rect x="57" y="48" width="405" height="216" rx="16" fill="#142139" stroke="#566a80"/>
+  <text x="77" y="77" fill="#F8FAFC" font-size="15" font-family="system-ui,sans-serif" font-weight="600">Access boundaries</text>
+  <rect x="89" y="91" width="341" height="142" rx="12" fill="#263952" stroke="#73849a"/>
+  <text x="108" y="117" fill="#CBD5E1" font-size="15" font-family="system-ui,sans-serif" font-weight="600">Identity &amp; roles</text>
+  <rect x="124" y="130" width="268" height="78" rx="9" fill="#142139" stroke="#FFAA7A"/>
+  <path d="M155 156v-6a9 9 0 0118 0v6" fill="none" stroke="#FFAA7A" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="151" y="156" width="26" height="24" rx="3" fill="#263952" stroke="#FFAA7A"/>
+  <text x="193" y="172" fill="#F8FAFC" font-size="15" font-family="system-ui,sans-serif" font-weight="600">Protected records</text>
+</svg>

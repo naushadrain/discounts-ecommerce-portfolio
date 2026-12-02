@@ -3,7 +3,7 @@ import { pageContent } from "@/config/seo";
 import { site } from "@/config/site";
 import { routes } from "@/constants";
 import { industries } from "@/data/industries";
-import { services } from "@/data/services";
+import { legacyServices, services } from "@/data/services";
 
 export const dynamic = "force-static";
 
@@ -13,7 +13,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const paths = [
     ...Object.values(routes).filter((path) => pageContent[path].published),
-    ...services.map(({ slug }) => `${routes.services}/${slug}`),
+    ...[...services, ...legacyServices].map(({ slug }) => `${routes.services}/${slug}`),
     ...industries.map(({ slug }) => `${routes.industries}/${slug}`),
   ];
 

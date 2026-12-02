@@ -1,24 +1,11 @@
 import { business, healthcare, industries, serviceDestinations } from "@/data/navigation-destinations";
+import { services } from "@/data/services";
 import { routes } from "@/constants";
 
-const serviceCopy = {
-  "web-development": "Corporate websites, applications, and scalable digital platforms.",
-  "mobile-app-development": "Android, iOS, and cross-platform mobile applications.",
-  "custom-software-development": "Tailored business applications, enterprise software, ERP, and CRM.",
-  "ecommerce-development": "Online stores, marketplaces, payments, and digital commerce.",
-  "ui-ux-design": "User-centered interfaces, design systems, and prototypes.",
-  "cloud-devops": "Cloud infrastructure, containerization, and deployment automation.",
-  "ai-automation": "AI integrations, intelligent applications, and workflow automation.",
-  "api-development": "REST APIs, third-party integrations, and connected systems.",
-  "software-testing": "Functional testing, performance testing, and quality assurance.",
-  cybersecurity: "Security-conscious architecture, assessment, and data protection.",
-  "it-consulting": "Technology strategy, architecture, and digital transformation planning.",
-  "maintenance-support": "Ongoing technical support, monitoring, and software improvements.",
-} satisfies Record<(typeof serviceDestinations)[number][0], string>;
-
-export const homeServices = serviceDestinations.map(([slug, title, , icon]) => ({
-  title, description: serviceCopy[slug], icon, href: `${routes.services}/${slug}`,
-}));
+export const homeServices = serviceDestinations.flatMap(([slug, title, , icon]) => {
+  const service = services.find(entry => entry.slug === slug);
+  return service ? [{ title, description: service.shortDescription, icon, href: `${routes.services}/${slug}` }] : [];
+});
 
 const healthcareFeatures = {
   telemedicine: ["Online doctor consultations", "Video visits", "Appointment booking", "Digital prescriptions", "Patient and doctor applications"],

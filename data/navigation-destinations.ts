@@ -58,18 +58,13 @@ export const industries = [
   ["startups-enterprises","Startups & Enterprises","Software for growing organizations.","briefcase"],
   ["ngo-government","NGO & Government","Tools for public and nonprofit services.","handshake"],
 ] as const satisfies readonly Destination[];
-
-const serviceAliases: Record<string, string> = {
-  "mobile-app-development": "mobile-development",
-  "custom-software-development": "custom-software",
-  "ecommerce-development": "e-commerce",
-};
-
-export function getServiceSourceSlug(slug: string) {
-  return Object.hasOwn(serviceAliases, slug) ? serviceAliases[slug] : slug;
+export const serviceDestinations = [...software, ...innovation, ...infrastructure];
+// Publication state is shared with client navigation without loading detail-page copy.
+const unpublishedServiceSlugs: ReadonlySet<string> = new Set();
+export function isServiceActive(slug: string) {
+  return !unpublishedServiceSlugs.has(slug);
 }
 
-export const serviceDestinations = [...software, ...innovation, ...infrastructure];
 export const solutionDestinations = [...healthcare, ...business];
 
 export function findDestination(destinations: readonly Destination[], slug: string): ContentEntry | undefined {
