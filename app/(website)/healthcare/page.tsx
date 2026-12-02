@@ -1,10 +1,11 @@
-import { ContentPage } from "@/components/shared/content-page";
+import { HealthcareLanding } from "@/components/sections/healthcare/healthcare-landing";
 import { pageMetadata } from "@/config/seo";
 import { routes } from "@/constants";
-import { healthcareServices } from "@/data/services";
+import "@/styles/services.css";
+import "@/styles/healthcare.css";
 
 export const metadata = pageMetadata(routes.healthcare);
 
 export default function HealthcarePage() {
-  return <ContentPage path={routes.healthcare} entries={healthcareServices} detailBase={routes.services} />;
+  return <HealthcareLanding/>;
 }

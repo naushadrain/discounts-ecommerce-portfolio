@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".4"/></pattern></defs>
+<rect width="520" height="306" fill="#E7EFED"/><rect width="520" height="306" fill="url(#dots)"/>
+<rect x="98" y="27" width="132" height="213" rx="18" fill="#142139" stroke="#142139"/>
+<rect x="103" y="33" width="122" height="199" rx="14" fill="white" stroke="#CBD5E1"/>
+<rect x="145" y="39" width="38" height="4" rx="2" fill="#142139" stroke="#142139"/>
+<text x="113" y="72" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#142139">Patient app</text>
+<rect x="110" y="87" width="108" height="29" rx="5" fill="#DCEFEA" stroke="none"/>
+<text x="116" y="106" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#0F766E">Appointments</text>
+<rect x="110" y="124" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="116" y="143" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">My documents</text>
+<rect x="110" y="161" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="116" y="180" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Notifications</text>
+<rect x="284" y="61" width="132" height="213" rx="18" fill="#142139" stroke="#142139"/>
+<rect x="289" y="67" width="122" height="199" rx="14" fill="white" stroke="#CBD5E1"/>
+<rect x="331" y="73" width="38" height="4" rx="2" fill="#142139" stroke="#142139"/>
+<text x="299" y="106" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#142139">Doctor app</text>
+<rect x="296" y="121" width="108" height="29" rx="5" fill="#DCEFEA" stroke="none"/>
+<text x="302" y="140" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#0F766E">Visit queue</text>
+<rect x="296" y="158" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="302" y="177" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Visit notes</text>
+<rect x="296" y="195" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="302" y="214" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Follow-ups</text>
+</svg>

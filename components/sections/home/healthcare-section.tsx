@@ -6,6 +6,7 @@ import { healthcareShowcase } from "@/data/homepage";
 import { HomeHeading, HomeIcon, HomeLink } from "./home-ui";
 
 export function HealthcareSection() {
+  if (!healthcareShowcase.length) return null;
   return (
     <section aria-labelledby="home-healthcare" className="home-healthcare home-section brand-dark text-white">
       <Container wide>

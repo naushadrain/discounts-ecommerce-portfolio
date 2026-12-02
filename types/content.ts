@@ -27,6 +27,7 @@ export interface Product extends ContentEntry {
 }
 
 export interface Project extends ContentEntry {
+  modules?: readonly string[];
   technologySlugs: readonly string[];
   category?: ProjectCategory;
   industry?: string;

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".4"/></pattern></defs>
+<rect width="520" height="306" fill="#E7EFED"/><rect width="520" height="306" fill="url(#dots)"/>
+<rect x="28" y="27" width="464" height="242" rx="10" fill="white" stroke="#9DAFBC"/>
+<rect x="28" y="27" width="464" height="39" rx="9" fill="#142139" stroke="#142139"/>
+<rect x="28" y="52" width="464" height="14" rx="0" fill="#142139" stroke="#142139"/>
+<path d="M47 46h14m-7-7v14" fill="none" stroke="#FFAA7A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="52" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Appointment calendar</text>
+<circle cx="468" cy="47" r="4" fill="#FFAA7A"/>
+<text x="53" y="97" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">Clinic schedule</text>
+<text x="63" y="123" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#475569">Mon</text>
+<rect x="55" y="133" width="72" height="28" rx="4" fill="#DCEFEA" stroke="none"/>
+<text x="62" y="151" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Reserved</text>
+<rect x="55" y="168" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="62" y="186" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="55" y="203" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="62" y="221" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<text x="147" y="123" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#475569">Tue</text>
+<rect x="139" y="133" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="146" y="151" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="139" y="168" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="146" y="186" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="139" y="203" width="72" height="28" rx="4" fill="#DCEFEA" stroke="none"/>
+<text x="146" y="221" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Reserved</text>
+<text x="231" y="123" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#475569">Wed</text>
+<rect x="223" y="133" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="230" y="151" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="223" y="168" width="72" height="28" rx="4" fill="#DCEFEA" stroke="none"/>
+<text x="230" y="186" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Reserved</text>
+<rect x="223" y="203" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="230" y="221" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<text x="315" y="123" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#475569">Thu</text>
+<rect x="307" y="133" width="72" height="28" rx="4" fill="#DCEFEA" stroke="none"/>
+<text x="314" y="151" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Reserved</text>
+<rect x="307" y="168" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="314" y="186" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="307" y="203" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="314" y="221" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<text x="399" y="123" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#475569">Fri</text>
+<rect x="391" y="133" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="398" y="151" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="391" y="168" width="72" height="28" rx="4" fill="#F1F5F9" stroke="none"/>
+<text x="398" y="186" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Open</text>
+<rect x="391" y="203" width="72" height="28" rx="4" fill="#DCEFEA" stroke="none"/>
+<text x="398" y="221" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Reserved</text>
+</svg>

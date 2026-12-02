@@ -38,6 +38,22 @@ export const healthcare = [
   ["healthcare-applications","Healthcare Mobile Applications","Mobile tools for patients and care teams.","smartphone"],
 ] as const satisfies readonly Destination[];
 
+export const healthcareDirectory = [
+  ...healthcare,
+  ["doctor-appointment","Doctor Appointment System","Doctor availability, booking and reception queues.","messages"],
+  ["clinic-management","Clinic Management System","Visit coordination and branch administration.","building"],
+  ["healthcare-billing","Healthcare Billing & Insurance","Charges, claims and reconciliation.","briefcase"],
+  ["remote-patient-monitoring","Remote Patient Monitoring","Device observations and care-team review.","heart"],
+  ["healthcare-erp","Healthcare ERP","Purchasing, staffing and financial administration.","boxes"],
+  ["healthcare-ai","Healthcare AI & Automation","Human-reviewed administrative assistance.","sparkles"],
+] as const satisfies readonly Destination[];
+
+// Navigation and static routes must use the same publication state.
+const unpublishedHealthcareSlugs: ReadonlySet<string> = new Set();
+export function isHealthcareActive(slug: string) {
+  return !unpublishedHealthcareSlugs.has(slug);
+}
+
 export const business = [
   ["erp-crm","ERP & CRM Solutions","Business operations and customer records.","building"],
   ["inventory-billing","Inventory & Billing Systems","Stock, invoices, and payments.","boxes"],
@@ -64,8 +80,6 @@ const unpublishedServiceSlugs: ReadonlySet<string> = new Set();
 export function isServiceActive(slug: string) {
   return !unpublishedServiceSlugs.has(slug);
 }
-
-export const solutionDestinations = [...healthcare, ...business];
 
 export function findDestination(destinations: readonly Destination[], slug: string): ContentEntry | undefined {
   const destination = destinations.find(([destinationSlug]) => destinationSlug === slug);

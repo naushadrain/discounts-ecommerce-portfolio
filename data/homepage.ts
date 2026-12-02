@@ -1,4 +1,4 @@
-import { business, healthcare, industries, serviceDestinations } from "@/data/navigation-destinations";
+import { business, healthcare, industries, isHealthcareActive, serviceDestinations } from "@/data/navigation-destinations";
 import { services } from "@/data/services";
 import { routes } from "@/constants";
 
@@ -16,7 +16,7 @@ const healthcareFeatures = {
   "healthcare-applications": ["Patient applications", "Doctor applications", "Health monitoring", "Appointment management"],
 } satisfies Record<(typeof healthcare)[number][0], string[]>;
 
-export const healthcareShowcase = healthcare.map(([id, title, description, icon]) => ({
+export const healthcareShowcase = healthcare.filter(([id]) => isHealthcareActive(id)).map(([id, title, description, icon]) => ({
   id, title, description, icon, href: `${routes.products}/${id}`, features: healthcareFeatures[id],
 }));
 

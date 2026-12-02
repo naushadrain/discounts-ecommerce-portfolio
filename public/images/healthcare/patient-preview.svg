@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".4"/></pattern></defs>
+<rect width="520" height="306" fill="#E7EFED"/><rect width="520" height="306" fill="url(#dots)"/>
+<rect x="178" y="38" width="132" height="213" rx="18" fill="#142139" stroke="#142139"/>
+<rect x="183" y="44" width="122" height="199" rx="14" fill="white" stroke="#CBD5E1"/>
+<rect x="225" y="50" width="38" height="4" rx="2" fill="#142139" stroke="#142139"/>
+<text x="193" y="83" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#142139">Patient app</text>
+<rect x="190" y="98" width="108" height="29" rx="5" fill="#DCEFEA" stroke="none"/>
+<text x="196" y="117" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#0F766E">Find a doctor</text>
+<rect x="190" y="135" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="196" y="154" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Choose time</text>
+<rect x="190" y="172" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="196" y="191" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Visit history</text>
+</svg>

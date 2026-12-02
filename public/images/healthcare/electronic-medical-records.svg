@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".4"/></pattern></defs>
+<rect width="520" height="306" fill="#E7EFED"/><rect width="520" height="306" fill="url(#dots)"/>
+<rect x="28" y="27" width="464" height="242" rx="10" fill="white" stroke="#9DAFBC"/>
+<rect x="28" y="27" width="464" height="39" rx="9" fill="#142139" stroke="#142139"/>
+<rect x="28" y="52" width="464" height="14" rx="0" fill="#142139" stroke="#142139"/>
+<path d="M47 46h14m-7-7v14" fill="none" stroke="#FFAA7A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="52" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Encounter record</text>
+<circle cx="468" cy="47" r="4" fill="#FFAA7A"/>
+<text x="53" y="97" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">Encounter workspace</text>
+<rect x="51" y="111" width="104" height="137" rx="7" fill="#DCEFEA" stroke="none"/>
+<text x="64" y="135" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">History</text>
+<text x="64" y="164" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">Notes</text>
+<text x="64" y="193" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">Reports</text>
+<text x="64" y="222" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">Sharing</text>
+<rect x="166" y="117" width="304" height="31" rx="2" fill="white" stroke="none"/>
+<circle cx="177" cy="132" r="3" fill="#0F766E"/>
+<text x="189" y="137" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#142139">Consultation note</text>
+<text x="360.56" y="137" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#475569">Draft</text>
+<rect x="166" y="152" width="304" height="31" rx="2" fill="#F1F5F9" stroke="none"/>
+<circle cx="177" cy="132" r="3" fill="#0F766E"/>
+<text x="189" y="137" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#142139">Lab attachment</text>
+<text x="360.56" y="137" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#475569">Received</text>
+<rect x="166" y="187" width="304" height="31" rx="2" fill="white" stroke="none"/>
+<circle cx="177" cy="132" r="3" fill="#0F766E"/>
+<text x="189" y="137" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#142139">Amendment</text>
+<text x="360.56" y="137" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#475569">For review</text>
+</svg>

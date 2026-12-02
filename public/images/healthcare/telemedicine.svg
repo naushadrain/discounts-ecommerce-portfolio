@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="306" viewBox="0 0 520 306">
+<defs><pattern id="dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#94A3B8" opacity=".4"/></pattern></defs>
+<rect width="520" height="306" fill="#E7EFED"/><rect width="520" height="306" fill="url(#dots)"/>
+<rect x="28" y="27" width="464" height="242" rx="10" fill="white" stroke="#9DAFBC"/>
+<rect x="28" y="27" width="464" height="39" rx="9" fill="#142139" stroke="#142139"/>
+<rect x="28" y="52" width="464" height="14" rx="0" fill="#142139" stroke="#142139"/>
+<path d="M47 46h14m-7-7v14" fill="none" stroke="#FFAA7A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="72" y="52" font-family="system-ui,sans-serif" font-size="15" font-weight="600" fill="#F8FAFC">Virtual visit</text>
+<circle cx="468" cy="47" r="4" fill="#FFAA7A"/>
+<text x="53" y="97" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#0F766E">Consultation workspace</text>
+<rect x="52" y="108" width="238" height="133" rx="7" fill="#142139" stroke="#142139"/>
+<circle cx="171" cy="165" r="23" fill="#47617A"/>
+<circle cx="171" cy="161" r="7" fill="#CBD5E1"/>
+<path d="M159 177q12-15 24 0" fill="none" stroke="#CBD5E1" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="112" y="219" font-family="system-ui,sans-serif" font-size="12" font-weight="600" fill="#F8FAFC">Clinician workspace</text>
+<rect x="329" y="76" width="132" height="213" rx="18" fill="#142139" stroke="#142139"/>
+<rect x="334" y="82" width="122" height="199" rx="14" fill="white" stroke="#CBD5E1"/>
+<rect x="376" y="88" width="38" height="4" rx="2" fill="#142139" stroke="#142139"/>
+<text x="344" y="121" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#142139">Patient app</text>
+<rect x="341" y="136" width="108" height="29" rx="5" fill="#DCEFEA" stroke="none"/>
+<text x="347" y="155" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#0F766E">Book a visit</text>
+<rect x="341" y="173" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="347" y="192" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Join session</text>
+<rect x="341" y="210" width="108" height="29" rx="5" fill="#F1F5F9" stroke="none"/>
+<text x="347" y="229" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#475569">Visit notes</text>
+</svg>

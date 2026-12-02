@@ -1,7 +1,7 @@
 import { routes } from "@/constants";
 import { team } from "@/data/team";
 import { partners } from "@/data/home-publication";
-import { business, healthcare, industries, infrastructure, innovation, isServiceActive, software, type Destination } from "@/data/navigation-destinations";
+import { business, healthcare, industries, infrastructure, innovation, isHealthcareActive, isServiceActive, software, type Destination } from "@/data/navigation-destinations";
 import type { NavigationGroup, NavigationItem, NavigationLink } from "@/types/navigation";
 
 function destinationLinks(base: string, items: readonly Destination[]): NavigationLink[] {
@@ -37,7 +37,10 @@ export const serviceGroups: readonly NavigationGroup[] = [
   { title: "Design & Innovation", links: destinationLinks(routes.services, innovation) },
   { title: "Infrastructure & Support", links: destinationLinks(routes.services, infrastructure) },
 ];
-export const healthcareLinks = destinationLinks(routes.products, healthcare);
+export const healthcareLinks = [
+  ...destinationLinks(routes.products, healthcare.filter(([slug]) => isHealthcareActive(slug))),
+  { label: "View All Healthcare Solutions", href: routes.healthcare + "#healthcare-solutions" },
+];
 const industryLinks = destinationLinks(routes.industries, industries);
 
 export const primaryNavigation: readonly NavigationItem[] = [

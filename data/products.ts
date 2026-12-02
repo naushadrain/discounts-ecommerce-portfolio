@@ -1,4 +1,5 @@
 import type { Product } from "@/types/content";
+import { healthcareSolutions } from "@/data/healthcare-solutions";
 
-// Add verified company content here when it is available.
-export const products: readonly Product[] = [];
+// Published solution profiles can describe concepts as well as available products.
+export const products: readonly Product[] = healthcareSolutions;
