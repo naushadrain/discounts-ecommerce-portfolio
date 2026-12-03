@@ -6,11 +6,11 @@ import { DetailPage } from "./detail-page";
 
 export type CatalogProps = { params: Promise<{ slug?: string[] }> };
 
-export function catalogParams(entries: readonly ContentEntry[]) {
+export function catalogParams(entries: readonly { slug: string }[]) {
   return [{ slug: [] }, ...entries.map(({ slug }) => ({ slug: [slug] }))];
 }
 
-export function catalogEntry(entries: readonly ContentEntry[], slug?: string[]) {
+export function catalogEntry<T extends { slug: string }>(entries: readonly T[], slug?: string[]) {
   if (!slug?.length) return undefined;
   const entry = slug.length === 1 && entries.find((item) => item.slug === slug[0]);
   if (!entry) notFound();

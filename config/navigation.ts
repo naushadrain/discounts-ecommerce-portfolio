@@ -28,7 +28,7 @@ export const companyLinks = {
 } satisfies Record<string, NavigationLink>;
 export const insightLinks = {
   blog: { label: "Blog & Articles", href: routes.blog },
-  caseStudies: { label: "Case Studies", href: routes.portfolio },
+  caseStudies: { label: "Case Studies", href: routes.caseStudies },
   technologies: { label: "Technologies", href: routes.technologies },
   faq: { label: "FAQs", href: `${routes.home}#faq` },
 } satisfies Record<string, NavigationLink>;

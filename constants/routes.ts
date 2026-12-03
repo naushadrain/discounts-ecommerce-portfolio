@@ -6,6 +6,7 @@ export const routes = {
   healthcare: "/healthcare",
   products: "/products",
   portfolio: "/portfolio",
+  caseStudies: "/case-studies",
   technologies: "/technologies",
   careers: "/careers",
   blog: "/blog",

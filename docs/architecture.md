@@ -39,13 +39,13 @@ docs/
 - `data/` contains typed local content. The service and healthcare entries come from the company brief. Other catalogs await verified entries.
 - `components/shared/` contains page scaffolding. `components/ui/` contains shadcn/ui primitives.
 - Pages use Server Components by default. Theme controls, the theme provider, and the error recovery control use Client Components.
-- Detail routes await Next.js route parameters. Verified services and the healthcare industry are prerendered. Unknown and unpublished detail entries display the not-found page.
+- Detail routes await Next.js route parameters. Active service, industry and product profiles are prerendered. Unknown and unpublished detail entries display the not-found page.
 - `lib/api-client.ts` holds optional Axios setup. Future Laravel adapters can map responses to the interfaces in `types/content.ts` inside `services/`.
 - Empty folders are reserved for future phases and are tracked with `.gitkeep`.
 
 ## Healthcare solution publishing
 
-The static `/healthcare` page introduces the development capabilities. The existing `/products/[slug]` route exports active healthcare profiles using `SolutionDetail` and retains the business destination fallback. The product catalog includes those profiles. Publication on the marketing site and commercial product availability are separate fields.
+The static `/healthcare` page introduces the development capabilities. The existing `/products/[slug]` route exports active healthcare profiles using `SolutionDetail` and renders business profiles with `BusinessDetail`. The product catalog includes those profiles. Publication on the marketing site and commercial product availability are separate fields.
 
 1. Add a unique slug, title, summary and existing icon key to `healthcareDirectory` in `data/navigation-destinations.ts`. The shorter `healthcare` collection supplies the approved homepage and menu selection. The catalog link exposes the full list. Add a slug to `unpublishedHealthcareSlugs` to withdraw its static route.
 2. Add the matching record in `data/healthcare-solutions.ts`. Follow `HealthcareContent` in `types/healthcare.ts` for modules, user roles, workflows, interfaces, integration candidates, deliverables and status. Array order controls display order. Use `Solution Concept` for unverified offerings. Reserve `Available Product` for an approved, launched product.
@@ -55,4 +55,28 @@ The static `/healthcare` page introduces the development capabilities. The exist
 
 Describe standards, device interfaces and payment or insurance connections as options until the organization and integration partner verify them. Obtain approval for claims about licensing, clinical validation, deployment, certification or compliance. Never place patient records, credentials, identifiers or private documents in the marketing catalog.
 
-A future Laravel adapter can supply the serializable solution model at build time. Validate CMS slugs, relationships and publication state before exporting. Quotation links already carry `industry=healthcare` or `solution=<slug>`; the future form should validate those values against the published catalog and preselect the request context. Clinical and operational transactions belong outside this public module.
+A future Laravel adapter can supply the serializable solution model at build time. Validate CMS slugs, relationships and publication state before exporting. Quotation links already carry `industry=healthcare` or `solution=<slug>`; the quote page resolves those values against the published catalog and displays the selected context. Clinical and operational transactions belong outside this public module.
+
+## Industries and business software
+
+- Add an industry destination in `data/navigation-destinations.ts` and its matching profile in `data/industries.ts`. The directory supplies titles, icons and menu order. The profile supplies audience, challenges, recommendations, integrations and FAQs. Active records generate `/industries/<slug>/`.
+- Add a business slug to `types/enterprise.ts` and a matching record in `data/business-solutions.ts`. Choose a category from `productCategories`. Healthcare entries share the catalog through `data/products.ts` and use the Healthcare Technology filter. Set `isActive` for publication and `isFeatured` for the featured showcase.
+- Use Solution Concept or Custom Development for proposed work. In Development requires confirmed ongoing work. Available Product requires verified availability. Add five to eight specific questions and answers to each profile.
+- Give each module a title, description and list of capabilities. The module explorer uses these fields for keyboard-accessible tabs and sample interface previews. The ordered workflows field supplies the public process diagram.
+- Set related product and service slugs on the industry. Business product pages derive their industry links from those recommendations. Supply related products on each business profile and reference only active destinations.
+- Place the product or industry SVG at `public/images/products/<slug>.svg` or `public/images/industries/<slug>.svg`. Use synthetic records and check the generated alternative text against the artwork. Optional additional product images use gallery entries with src and alt fields.
+- Both landing pages use `config/seo.ts`. Detail metadata comes from the profile and the canonical slug. The export includes active products and industries in the sitemap when a valid production origin is configured. Map previously published business slugs in `productAliases` to preserve incoming links.
+- Industry recommendations can carry both industry and solution slugs to the quote page. Only matching published names are displayed. Online submission requires a future intake integration.
+- A Laravel CMS adapter can return the serializable fields defined in `types/enterprise.ts` at build time. Validate slugs, publication status, referenced assets and relationships before generating routes. Rebuild the static export after publishing changes.
+
+## Portfolio and case studies
+
+The existing optional catch-all under `app/(website)/portfolio` serves the index and one canonical detail page per published slug. The Case Studies overview filters the same records by industry and technology and links to those details. Both routes use the existing static export. Unknown, nested, draft and archived slugs have no detail page.
+
+1. Add a record in `data/projects.ts` using `ProjectProfile` in `types/project.ts`. A concept brief can reuse the existing solution catalog for workflow, modules and capabilities. Enter its original editorial description, proposed technology choices and architecture separately. For verified projects supply a full profile in the records array. Keep the slug stable.
+2. Choose a primary category and optional secondary categories from the shared category list. Set the industry, technologies and published relationship slugs. Set `isFeatured` and `displayOrder` to curate the portfolio. The homepage and existing verified-work sections receive only completed client work.
+3. Use Draft while reviewing. Confirm ownership for internal products, active development for ongoing projects, an actual artifact for prototypes, and implementation evidence for completed client work. Use Solution Concept for proposals. To publish, set both `publicationStatus` to Published and `isPublished` to true. To archive, set Archived and clear the flag, remove the project's private assets from public hosting and rebuild.
+4. Store approved public media in `public/images/projects/<slug>/`. Include device type, dimensions, captions and alt text. Set cover, hero, gallery and social images as appropriate. Review and sanitize pixels, filenames and metadata before adding media to public assets. Keep draft screenshots and private evidence outside the public directory and client bundles.
+5. Include optional client names and logos only with disclosure permission. Each verified metric needs a source approved for public display, a measurement context and a value. Testimonials have their own permission flag. Publish only approved public links. Concepts show intended benefits and proposed technologies.
+6. Configure index metadata in `config/seo.ts` and detail metadata on the record. Set the verified public site origin before building to emit absolute canonicals, social images and sitemap entries. Quote links carry the published project slug. Rebuild after publication changes.
+7. A future Laravel adapter should select published records server-side, validate classifications and relationship slugs, project only approved fields into the public model, and keep private files in access-controlled storage. The static frontend requires no live API.
