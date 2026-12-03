@@ -18,7 +18,7 @@ export function CompanyAchievements() {
 }
 
 export function LeadershipTeam() {
-  if (!team.length) return null;
+  if (!team.length) return <Section id="team"><Heading id="team" label="Our people" title="The People Behind the Technology">Explore how software design, engineering and business understanding come together at Discounts.</Heading><HomeLink href={routes.team}>View All Team Members</HomeLink></Section>;
   const members = [...team].sort((a, b) => (a.displayOrder ?? Infinity) - (b.displayOrder ?? Infinity));
   return <Section id="team"><Heading id="team" label="Our people" title="Meet the People Behind the Technology">Technology is built by people who combine creativity, technical knowledge and a shared commitment to solving meaningful challenges.</Heading>
     <ul className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">{members.map(member => (
@@ -28,7 +28,7 @@ export function LeadershipTeam() {
         {member.linkedIn && <HomeLink href={member.linkedIn} label={member.name + " on LinkedIn"}>LinkedIn</HomeLink>}
         {member.socialLinks?.map(link => <HomeLink key={link.href} href={link.href} label={member.name + " on " + link.label}>{link.label}</HomeLink>)}
       </li>
-    ))}</ul>
+    ))}</ul><HomeLink href={routes.team}>View All Team Members</HomeLink>
   </Section>;
 }
 

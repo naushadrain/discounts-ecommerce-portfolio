@@ -12,6 +12,8 @@ export const routes = {
   quality: "/quality-assurance",
   engagement: "/engagement-models",
   technologies: "/technologies",
+  team: "/team",
+  internships: "/careers/internships",
   careers: "/careers",
   blog: "/blog",
   contact: "/contact",

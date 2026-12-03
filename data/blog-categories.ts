@@ -1,0 +1,2 @@
+const names = ["Software Development","Healthcare Technology","Telemedicine","Web Development","Mobile Applications","Enterprise ERP","SaaS Development","E-commerce","Cloud and DevOps","AI and Automation","Cybersecurity","UI/UX Design","Digital Transformation","Company News"];
+export const blogCategories=names.map(title=>({title,slug:title.toLowerCase().replace(/[ /]+/g,"-"),description:"Articles and practical perspectives on "+title.toLowerCase()+"."}));

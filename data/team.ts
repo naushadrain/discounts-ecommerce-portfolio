@@ -1,4 +1,4 @@
-import type { TeamMember } from "@/types/content";
-
-// Add verified company content here when it is available.
-export const team: readonly TeamMember[] = [];
+import type { StaffProfile } from "@/types/team";
+const members: readonly StaffProfile[] = [];
+export const team = members.filter(m => m.isActive && m.isPublished && m.publicationPermission)
+  .sort((a,b) => (a.displayOrder ?? Infinity) - (b.displayOrder ?? Infinity));

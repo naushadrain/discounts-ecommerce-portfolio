@@ -1,5 +1,5 @@
 import { routes } from "@/constants";
-import { team } from "@/data/team";
+
 import { partners } from "@/data/home-publication";
 import { business, healthcare, industries, infrastructure, innovation, isHealthcareActive, isServiceActive, software, type Destination } from "@/data/navigation-destinations";
 import type { NavigationGroup, NavigationItem, NavigationLink } from "@/types/navigation";
@@ -20,7 +20,8 @@ export const legalLinks = [
 export const companyLinks = {
   about: { label: "About Us", href: routes.about, description: "Get to know Discounts Pvt. Ltd." },
   mission: { label: "Mission, Vision & Values", href: `${routes.about}#mission-vision` },
-  team: { label: team.length ? "Leadership & Team" : "Company Culture", href: `${routes.about}#${team.length ? "team" : "culture"}` },
+  team: {label:"Our Team",href:routes.team},
+  internships: {label:"Internships",href:routes.internships},
   whyUs: { label: "Why Choose Us", href: `${routes.about}#why-choose-us` },
   process: { label: "Our Development Process", href: routes.process },
   engagement: { label:"Engagement Models", href:routes.engagement },

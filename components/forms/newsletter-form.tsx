@@ -14,7 +14,7 @@ export function NewsletterForm({ endpoint }: { endpoint: string }) {
   const [confirmed, setConfirmed] = useState(false);
   const { register, handleSubmit, reset, setError, clearErrors, formState } = useForm<NewsletterInput>({
     resolver: zodResolver(newsletterSchema),
-    defaultValues: { email: "" },
+    defaultValues: { email: "", consent:false },
   });
   const { errors, isSubmitting } = formState;
 
@@ -58,6 +58,8 @@ export function NewsletterForm({ endpoint }: { endpoint: string }) {
           {isSubmitting ? "Subscribing…" : "Subscribe"}
         </button>
       </div>
+      <label className="mt-3 block text-sm text-white"><input type="checkbox" {...register("consent")} aria-invalid={!!errors.consent} aria-describedby={errors.consent?inputId+"-consent-error":hintId}/> I agree to receive newsletter updates.</label>
+      {errors.consent && <p role="alert" id={inputId+"-consent-error"}>{errors.consent.message}</p>}
       <p id={hintId} className="mt-2 text-sm text-(--brand-on-dark-muted)">
         We use your email to send newsletter updates. See our <Link href={routes.privacy} className="underline underline-offset-4">Privacy Policy</Link>.
       </p>

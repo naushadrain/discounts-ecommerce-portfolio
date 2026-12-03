@@ -1,4 +1,4 @@
-import type { ContentEntry } from "@/types/content";
-
-// Add verified openings here when available.
-export const openings: readonly ContentEntry[] = [];
+// Preserve the original directory import for existing consumers.
+export { openJobs as getOpenings } from "./jobs";
+import { openJobs } from "./jobs";
+export const openings = openJobs();

@@ -12,7 +12,7 @@ export const footerGroups: readonly NavigationGroup[] = [
     title: "Company",
     links: [
       companyLinks.about, companyLinks.team, companyLinks.whyUs,
-      companyLinks.process, companyLinks.engagement, companyLinks.careers, { label: "Portfolio", href: routes.portfolio }, contactLink,
+      companyLinks.process, companyLinks.engagement, companyLinks.careers, companyLinks.internships, { label: "Portfolio", href: routes.portfolio }, contactLink,
     ],
   },
   {

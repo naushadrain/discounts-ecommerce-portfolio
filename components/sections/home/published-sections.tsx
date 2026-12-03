@@ -2,7 +2,8 @@ import { Tabs } from "@base-ui/react/tabs";
 import Image from "next/image";
 import { Container } from "@/components/shared/container";
 import { routes } from "@/constants";
-import { insights, metrics, partners, projectCategories } from "@/data/home-publication";
+import { articles, publicCategories, readingMinutes } from "@/data/blog";
+import { metrics, partners, projectCategories } from "@/data/home-publication";
 import { projects } from "@/data/projects";
 import { team } from "@/data/team";
 import { technologies } from "@/data/technologies";
@@ -120,14 +121,15 @@ export function TestimonialsSection() {
 }
 
 export function TeamSection() {
-  if (!team.length) return null;
+  const featured = team.filter(m=>m.isFeatured);
+  if (!featured.length) return null;
 
   return (
     <section aria-labelledby="home-team" className="home-section">
       <Container wide>
         <HomeHeading id="home-team" label="Our People" title="The People Behind the Technology" />
         <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {team.map(({ slug, name, role, bio, photo, linkedIn }) => (
+          {featured.map(({ slug, name, role, bio, photo, linkedIn }) => (
             <li key={slug} className="rounded-xl border bg-card p-4">
               {photo && <EditorialImage image={photo} />}
               <h3 className="mt-2 text-lg font-bold">{name}</h3>
@@ -137,13 +139,14 @@ export function TeamSection() {
             </li>
           ))}
         </ul>
-        <HomeLink href={routes.about}>Meet Our Team</HomeLink>
+        <HomeLink href={routes.team}>View All Team Members</HomeLink>
       </Container>
     </section>
   );
 }
 
 export function InsightsSection() {
+  const insights=articles.slice(0,3).map(a=>({title:a.title,category:publicCategories.find(c=>c.slug===a.categorySlug)?.title,excerpt:a.excerpt,image:a.coverImage,href:routes.blog+"/"+a.slug,publishedOn:a.publishedAt,readingMinutes:readingMinutes(a)}));
   if (!insights.length) return null;
 
   return (
@@ -153,7 +156,7 @@ export function InsightsSection() {
         <ul className="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {insights.map(({ title, category, excerpt, image, href, publishedOn, readingMinutes }) => (
             <li key={href} className="rounded-xl border bg-card p-4">
-              <EditorialImage image={image} />
+              {image && <EditorialImage image={image} />}
               <p className="mt-3 text-sm text-muted-foreground">{category} · <time dateTime={publishedOn}>{publishedOn}</time> · {readingMinutes} min read</p>
               <h3 className="mt-2 text-lg font-bold">{title}</h3>
               <p className="mt-2 text-sm text-muted-foreground">{excerpt}</p>
