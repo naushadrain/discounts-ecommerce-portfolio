@@ -79,7 +79,7 @@ function NavigationItems({ pathname }: { pathname: string }) {
           const expanded = menu?.id === item.id;
           const compact = item.groups.length === 1;
           const active = item.id === "insights"
-            ? [routes.blog, routes.technologies].some((href) => matches(pathname, href))
+            ? [routes.blog, routes.caseStudies, routes.technologies, routes.architecture, routes.quality].some((href) => matches(pathname, href))
             : item.groups.some(({ links }) => links.some(({ href }) => matches(pathname, href)))
               || Boolean(item.overview && matches(pathname, item.overview.href));
           const panelId = `desktop-menu-${item.id}`;

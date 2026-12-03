@@ -1,3 +1,5 @@
+import { Fragment } from "react";
+import { TechnologyLink } from "@/components/sections/engineering/technology-link";
 import Image from "next/image";
 import { Tabs } from "@base-ui/react/tabs";
 import { HomeLink } from "@/components/sections/home/home-ui";
@@ -49,7 +51,7 @@ export function ProjectDetail({p}: {p: ProjectProfile}) {
       {!!p.userRoles?.length && <><h3 className="mt-6">People involved</h3><Tags items={p.userRoles}/></>}</Band>}
     {!!p.architecture?.length && <Band id="architecture" label="Technical architecture" title={concept ? "Proposed System Architecture" : "System Architecture"} tone="service-dark">
       <ol className="work-diagram">{p.architecture.map(v => <li key={v}>{v}</li>)}</ol>
-      <div className="service-split mt-6"><div><h3 className="text-white">{concept ? "Technology options" : "Technology stack"}</h3><p>{p.technologies?.join(" · ")}</p></div>
+      <div className="service-split mt-6"><div><h3 className="text-white">{concept ? "Technology options" : "Technology stack"}</h3><p>{p.technologies?.map((name,i)=><Fragment key={name}>{i>0 && " · "}<TechnologyLink name={name}/></Fragment>)}</p></div>
       {!!p.integrations?.length && <div><h3 className="text-white">Integration points</h3><p>{p.integrations.join(" · ")}</p></div>}</div></Band>}
     {!!p.developmentProcess?.length && <Band id="process" label="Development process" title={concept ? "Proposed Development Approach" : "Our Approach"}>
       <ol className="service-process">{p.developmentProcess.map(v => <li key={v}>{v}</li>)}</ol>

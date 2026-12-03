@@ -22,7 +22,8 @@ export const companyLinks = {
   mission: { label: "Mission, Vision & Values", href: `${routes.about}#mission-vision` },
   team: { label: team.length ? "Leadership & Team" : "Company Culture", href: `${routes.about}#${team.length ? "team" : "culture"}` },
   whyUs: { label: "Why Choose Us", href: `${routes.about}#why-choose-us` },
-  process: { label: "Our Development Process", href: `${routes.about}#development-process` },
+  process: { label: "Our Development Process", href: routes.process },
+  engagement: { label:"Engagement Models", href:routes.engagement },
   careers: { label: "Careers", href: routes.careers, description: "Explore career opportunities." },
   partners: { label: partners.length ? "Partners & Clients" : "Collaborate With Us", href: `${routes.about}#${partners.length ? "partners" : "global-reach"}` },
 } satisfies Record<string, NavigationLink>;
@@ -30,6 +31,8 @@ export const insightLinks = {
   blog: { label: "Blog & Articles", href: routes.blog },
   caseStudies: { label: "Case Studies", href: routes.caseStudies },
   technologies: { label: "Technologies", href: routes.technologies },
+  architecture: {label:"Software Architecture",href:routes.architecture},
+  quality: {label:"Quality Assurance",href:routes.quality},
   faq: { label: "FAQs", href: `${routes.home}#faq` },
 } satisfies Record<string, NavigationLink>;
 export const serviceGroups: readonly NavigationGroup[] = [

@@ -1,10 +1,8 @@
-import { ContentPage } from "@/components/shared/content-page";
+import { StackLanding } from "@/components/sections/engineering/catalog";
 import { pageMetadata } from "@/config/seo";
 import { routes } from "@/constants";
-import { technologies } from "@/data/technologies";
+import "@/styles/services.css";
+import "@/styles/engineering.css";
 
 export const metadata = pageMetadata(routes.technologies);
-
-export default function TechnologiesPage() {
-  return <ContentPage path={routes.technologies} entries={technologies} />;
-}
+export default function Page() { return <StackLanding/>; }

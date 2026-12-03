@@ -7,6 +7,7 @@ import { routes } from "@/constants";
 import { industries } from "@/data/navigation-destinations";
 import { projects } from "@/data/projects";
 import { services } from "@/data/services";
+import { TechnologyLink } from "@/components/sections/engineering/technology-link";
 import { technologies } from "@/data/technologies";
 import type { ServiceProfile } from "@/types/service";
 import { Band, EngagementBand, HealthcareBand, ServiceCard, ServiceFaq, ServiceHero, ServiceSchema, TrustBand, quotePath } from "./service-ui";
@@ -50,7 +51,7 @@ export function ServiceDetail({ service }: { service: ServiceProfile }) {
         const verified = technologies.find(t => t.title.toLowerCase() === name.toLowerCase());
         return <li key={name}>
           {verified?.logo && <Image {...verified.logo} alt="" sizes="24px" className="mr-2 inline size-6 object-contain"/>}
-          {verified?.title ?? name}{verified && <small> · {verified.category}</small>}
+          <TechnologyLink name={verified?.title ?? name}/>{verified && <small> · {verified.category}</small>}
         </li>;
       })}</ul>
     </Band>
